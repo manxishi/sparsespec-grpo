@@ -1,0 +1,30 @@
+{
+  "run": "sparsespec-smoke-v1",
+  "kind": "RQ3 smoke: 2 GRPO steps with the SparseSpec engine",
+  "status": "completed",
+  "git_sha": "3153787a8c9ae544b7cd3cdf6a2fe985be89a5ee",
+  "command": "SPARSESPEC_DIAGNOSTIC_IMAGE=im-3MJZuCCADcIv4wByOZ6y82 modal run --detach modal_app/sparsespec.py::train --run sparsespec-smoke-v1 --steps 2 --resume-every 0",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "app": "ap-NwfGkIAQsso7rxhYCOnkuz",
+  "gpu": "H100!:2",
+  "factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine": {
+    "name": "sparsespec",
+    "version": "5c9616c9af10-patch1-adapter5"
+  },
+  "engine_kwargs": {
+    "max_num_seqs": 128,
+    "weight_sync": "inplace"
+  },
+  "env": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB\nNVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "3153787a8c9ae544b7cd3cdf6a2fe985be89a5ee",
+    "modal_gpu_pin": "H100!:2"
+  },
+  "seed": 0,
+  "steps": 2,
+  "note": "Smoke test only; not part of the 30-step RQ3 arm. Engine logs gzipped after download."
+}

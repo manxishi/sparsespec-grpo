@@ -1,0 +1,265 @@
+{
+  "run": "rq4-vllm-seed0",
+  "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+  "engine": {
+    "name": "vllm",
+    "version": "0.33.0"
+  },
+  "env": {
+    "vllm": "0.33.0",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.20.2",
+    "cuda": "13.0",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "1977d02",
+    "modal_gpu_pin": "H100!",
+    "command": "modal run --detach modal_app/bench.py --preset rq4 --n 8  (scores: --preset score-rq4)"
+  },
+  "labels": {
+    "step000": {
+      "status": "done",
+      "spec": {
+        "run": "rq4-vllm-seed0",
+        "label": "step000",
+        "ckpt": 0,
+        "prompts": "rq4",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 256
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0",
+        "max_model_len": 17408,
+        "max_num_seqs": 256,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-000"
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5556.24,
+        "len/p50": 4233,
+        "len/p90": 11253,
+        "len/max": 16384,
+        "len/truncation_rate": 0.049375,
+        "time/rollout_s": 1587.5612564086914,
+        "time/rollout_full_batch_s": 1180.8394091129303,
+        "time/rollout_tail_s": 406.7218346595764,
+        "rollout/tokens_per_s": 5599.773844387281,
+        "rollout/full_batch_tokens_per_s": 5940.270917337892,
+        "rollout/tail_tokens_per_s": 4611.205596005838,
+        "rollout/decode_steps": 68784,
+        "rollout/tail_steps": 22183,
+        "rollout/tail_ms_per_step": 18.3348435585618,
+        "n_prompts": 200,
+        "n": 8,
+        "n_samples": 1600,
+        "tokens_total": 8889984,
+        "reward/mean": 0.894375,
+        "reward/frac_prompts_all_equal": 0.745,
+        "mem/gpu_peak_gb": 72.56634521484375,
+        "mem/host_rss_peak_gb": 15.20828628540039,
+        "mem/n_samples": 3145,
+        "time/reward_s": 3.621277332305908,
+        "engine_init_s": 79.25702214241028
+      },
+      "t_done": 1795906257.8503754
+    },
+    "step050": {
+      "status": "done",
+      "spec": {
+        "run": "rq4-vllm-seed0",
+        "label": "step050",
+        "ckpt": 50,
+        "prompts": "rq4",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 256
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-050"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0",
+        "max_model_len": 17408,
+        "max_num_seqs": 256,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-050"
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5533.845,
+        "len/p50": 4322,
+        "len/p90": 11377,
+        "len/max": 16384,
+        "len/truncation_rate": 0.043125,
+        "time/rollout_s": 1576.8533282279968,
+        "time/rollout_full_batch_s": 1185.318768978119,
+        "time/rollout_tail_s": 391.5345468521118,
+        "rollout/tokens_per_s": 5615.076457332866,
+        "rollout/full_batch_tokens_per_s": 5966.650647148031,
+        "rollout/tail_tokens_per_s": 4550.732532608417,
+        "rollout/decode_steps": 69563,
+        "rollout/tail_steps": 22836,
+        "rollout/tail_ms_per_step": 17.145496008587834,
+        "n_prompts": 200,
+        "n": 8,
+        "n_samples": 1600,
+        "tokens_total": 8854152,
+        "reward/mean": 0.905,
+        "reward/frac_prompts_all_equal": 0.81,
+        "mem/gpu_peak_gb": 72.69134521484375,
+        "mem/host_rss_peak_gb": 16.211349487304688,
+        "mem/n_samples": 3090,
+        "time/reward_s": 4.248444318771362,
+        "engine_init_s": 85.54688692092896
+      },
+      "t_done": 1795907945.9214396
+    },
+    "step100": {
+      "status": "done",
+      "spec": {
+        "run": "rq4-vllm-seed0",
+        "label": "step100",
+        "ckpt": 100,
+        "prompts": "rq4",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 256
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-100"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0",
+        "max_model_len": 17408,
+        "max_num_seqs": 256,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-100"
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5304.6225,
+        "len/p50": 4137,
+        "len/p90": 10772,
+        "len/max": 16384,
+        "len/truncation_rate": 0.035,
+        "time/rollout_s": 1452.873334646225,
+        "time/rollout_full_batch_s": 1097.6560010910034,
+        "time/rollout_tail_s": 355.2173182964325,
+        "rollout/tokens_per_s": 5841.800381081867,
+        "rollout/full_batch_tokens_per_s": 6216.328242380094,
+        "rollout/tail_tokens_per_s": 4684.473178223168,
+        "rollout/decode_steps": 64811,
+        "rollout/tail_steps": 21422,
+        "rollout/tail_ms_per_step": 16.581893301112526,
+        "n_prompts": 200,
+        "n": 8,
+        "n_samples": 1600,
+        "tokens_total": 8487396,
+        "reward/mean": 0.90125,
+        "reward/frac_prompts_all_equal": 0.8,
+        "mem/gpu_peak_gb": 72.81048583984375,
+        "mem/host_rss_peak_gb": 16.174163818359375,
+        "mem/n_samples": 2884,
+        "time/reward_s": 5.0063135623931885,
+        "engine_init_s": 80.43924808502197
+      },
+      "t_done": 1795909505.6951098
+    }
+  },
+  "scores": {
+    "step000.ckpt000": {
+      "status": "done",
+      "label": "step000",
+      "ckpt": 0,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 1600,
+      "n_tokens": 8889984,
+      "nll_per_token": 0.2525375378155457,
+      "score_s": 86.02312803268433
+    },
+    "step050.ckpt050": {
+      "status": "done",
+      "label": "step050",
+      "ckpt": 50,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-050"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 1600,
+      "n_tokens": 8854152,
+      "nll_per_token": 0.24427047782384678,
+      "score_s": 84.00922393798828
+    },
+    "step100.ckpt100": {
+      "status": "done",
+      "label": "step100",
+      "ckpt": 100,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-100"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 1600,
+      "n_tokens": 8487396,
+      "nll_per_token": 0.25135690531393995,
+      "score_s": 79.97478127479553
+    }
+  }
+}

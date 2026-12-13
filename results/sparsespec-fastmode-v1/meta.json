@@ -1,0 +1,943 @@
+{
+  "status": "failed",
+  "kind": "fast-mode-validation",
+  "git_sha": "ea30c9e3d100c07506e8595ba5c3824c34456433",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "started": 1796026626.278144,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu128",
+  "seed": 0,
+  "common": {
+    "max_num_seqs": 8,
+    "max_model_len": 2048,
+    "chunk_size": 64
+  },
+  "configs": {
+    "reference": {
+      "cuda_graphs": false,
+      "async_cpu": false,
+      "reserve": "cap",
+      "kv_capacity": 32768
+    },
+    "fast": {
+      "kv_capacity": 32768
+    },
+    "fast-pressure": {
+      "kv_capacity": 4096
+    }
+  },
+  "n_prompts": 4,
+  "n": 4,
+  "max_tokens": 1024,
+  "temperature": 1.0,
+  "nll_tolerance": 0.08,
+  "modes": {
+    "sparse": {
+      "sets": {
+        "reference": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.18478660939067704,
+            "tokens": 16384,
+            "per_sequence": [
+              0.28712180218018535,
+              0.25552138772031624,
+              0.21409416588295732,
+              0.2925029358023631,
+              0.17665145339937152,
+              0.14966954808582555,
+              0.17770741652064262,
+              0.18289847921846983,
+              0.10538607179632473,
+              0.15710665296796406,
+              0.12321826027818455,
+              0.1420253667171781,
+              0.14846203346135278,
+              0.18139956871883317,
+              0.20484402990040157,
+              0.15797657760046224
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": true,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 2234
+          },
+          "graph_tokens": {
+            "total": 38577,
+            "captured": 0,
+            "padded": 0
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "sparse",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": false,
+            "async_cpu": false,
+            "graph_sizes": [],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "cap",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": "identity-map-v1",
+            "offload_index_jit_warmed": true,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": true,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 2234
+            },
+            "graph_tokens": {
+              "total": 38577,
+              "captured": 0,
+              "padded": 0
+            }
+          },
+          "rollout_s": 42.50163769721985,
+          "iterations": 2600,
+          "drafted": 17537,
+          "accepted": 14238
+        },
+        "fast": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.17938832081080663,
+            "tokens": 16384,
+            "per_sequence": [
+              0.3385225021110183,
+              0.28250435680362973,
+              0.3028123791934205,
+              0.24791640579249974,
+              0.15246572539157532,
+              0.17129145578470215,
+              0.15674085353182102,
+              0.12588517381759032,
+              0.1478817566398189,
+              0.08401278463820255,
+              0.12539784057414755,
+              0.11521049051830712,
+              0.14454534285871184,
+              0.16399857051057384,
+              0.1619291932774936,
+              0.14909830152939352
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 2235
+          },
+          "graph_tokens": {
+            "total": 38442,
+            "captured": 38442,
+            "padded": 8746
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "sparse",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": "identity-map-v1",
+            "offload_index_jit_warmed": true,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 2235
+            },
+            "graph_tokens": {
+              "total": 38442,
+              "captured": 38442,
+              "padded": 8746
+            }
+          },
+          "rollout_s": 10.675328254699707,
+          "iterations": 2918,
+          "drafted": 17473,
+          "accepted": 14240
+        },
+        "fast-pressure": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.18712577157933147,
+            "tokens": 16384,
+            "per_sequence": [
+              0.30707642909305355,
+              0.31600625706105184,
+              0.29564314423572874,
+              0.28663815581969493,
+              0.17573418682149705,
+              0.1830151090455331,
+              0.1633870282037773,
+              0.14272950318050165,
+              0.12290218168394336,
+              0.12850212990966514,
+              0.1287417273652829,
+              0.1623623375339639,
+              0.1316130906762601,
+              0.16105375702656471,
+              0.14395195027559685,
+              0.14465535733718843
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 8069,
+            "restore_pages": 8069,
+            "parked_requests": 19,
+            "normal_restores": 0,
+            "spec_restores": 19,
+            "spec_offload_pages": 8069,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 2099
+          },
+          "graph_tokens": {
+            "total": 38676,
+            "captured": 26222,
+            "padded": 5554
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "sparse",
+            "draft_length": 8,
+            "kv_capacity": 4096,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 469762048,
+            "kv_host_bytes": 704643072,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": "identity-map-v1",
+            "offload_index_jit_warmed": true,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 8069,
+              "restore_pages": 8069,
+              "parked_requests": 19,
+              "normal_restores": 0,
+              "spec_restores": 19,
+              "spec_offload_pages": 8069,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 2099
+            },
+            "graph_tokens": {
+              "total": 38676,
+              "captured": 26222,
+              "padded": 5554
+            }
+          },
+          "rollout_s": 19.179932355880737,
+          "iterations": 4288,
+          "drafted": 17583,
+          "accepted": 14215
+        }
+      },
+      "checks": {
+        "reference_plausible": {
+          "nll_per_token": 0.18478660939067704,
+          "pass": true
+        },
+        "fast": {
+          "gap": -0.005398288579870403,
+          "tolerance": 0.08,
+          "pass": true,
+          "worst_sequence_nll": 0.3385225021110183,
+          "reference_worst_sequence_nll": 0.2925029358023631,
+          "fast_acceptance": 0.8149716705774623,
+          "reference_acceptance": 0.8118834464275532
+        },
+        "fast-pressure": {
+          "gap": 0.002339162188654431,
+          "tolerance": 0.08,
+          "pass": true,
+          "worst_sequence_nll": 0.31600625706105184,
+          "reference_worst_sequence_nll": 0.2925029358023631,
+          "fast-pressure_acceptance": 0.8084513450491952,
+          "reference_acceptance": 0.8118834464275532
+        }
+      },
+      "weight_freshness": {
+        "perturbation": {
+          "key": "model.norm.weight",
+          "scale": 0.5
+        },
+        "load_s": 22.23346972465515,
+        "pool_and_graphs_kept": true,
+        "inplace": {
+          "n": 16,
+          "tokens": 4096,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 2.2620981188607585,
+            "tokens": 4096,
+            "per_sequence": [
+              0.5117341431625093,
+              10.77598906771891,
+              0.7221253560489724,
+              0.7074025325248525,
+              0.34759938017832914,
+              0.3307046792122934,
+              1.836458392785906,
+              0.37330061558429684,
+              0.29716306353644184,
+              7.876654864002191,
+              0.275592277480752,
+              0.3322391905311992,
+              11.042908476607408,
+              0.23303461230305508,
+              0.1980672329360211,
+              0.3325960171590009
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 2908,
+            "peak_verify_kv": 709
+          },
+          "graph_tokens": {
+            "total": 9731,
+            "captured": 9731,
+            "padded": 2774
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "/tmp/perturbed-checkpoint",
+            "revision": null,
+            "seed": 0,
+            "kv_cache": "sparse",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": "identity-map-v1",
+            "offload_index_jit_warmed": true,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 2908,
+              "peak_verify_kv": 709
+            },
+            "graph_tokens": {
+              "total": 9731,
+              "captured": 9731,
+              "padded": 2774
+            }
+          },
+          "rollout_s": 1.9730956554412842,
+          "iterations": 657,
+          "drafted": 3962,
+          "accepted": 3628
+        },
+        "cold": {
+          "n": 16,
+          "tokens": 3844,
+          "stop_count": 1,
+          "nll": {
+            "nll_per_token": 3.5279354886430068,
+            "tokens": 3844,
+            "per_sequence": [
+              9.036861062481037,
+              0.6640426329715644,
+              11.327336393296719,
+              0.8049556036318418,
+              9.74290943145752,
+              0.3426205738465844,
+              0.3055659082929646,
+              8.72618538664456,
+              0.40831589647375033,
+              0.3716002812650248,
+              0.19298230704611816,
+              11.095052872486121,
+              0.21214143454013942,
+              0.4530590670387227,
+              8.631273995872114,
+              0.24992994590136705
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 2908,
+            "peak_verify_kv": 703
+          },
+          "graph_tokens": {
+            "total": 9185,
+            "captured": 9185,
+            "padded": 2571
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "/tmp/perturbed-checkpoint",
+            "revision": null,
+            "seed": 0,
+            "kv_cache": "sparse",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "reload",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": "identity-map-v1",
+            "offload_index_jit_warmed": true,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 2908,
+              "peak_verify_kv": 703
+            },
+            "graph_tokens": {
+              "total": 9185,
+              "captured": 9185,
+              "padded": 2571
+            }
+          },
+          "rollout_s": 1.9288928508758545,
+          "iterations": 646,
+          "drafted": 3705,
+          "accepted": 3433
+        },
+        "matches_cold": {
+          "gap": -1.2658373697822483,
+          "tolerance": 0.7055870977286014,
+          "pass": false
+        },
+        "self_nll_before_update": 0.17938832081080663,
+        "graphs_used_after_sync": true,
+        "pass": false
+      }
+    },
+    "full": {
+      "sets": {
+        "reference": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.1836471980904578,
+            "tokens": 16384,
+            "per_sequence": [
+              0.2730495707506039,
+              0.2727248356892712,
+              0.37800361573593866,
+              0.27368689286242714,
+              0.12354374207710636,
+              0.1650099735350397,
+              0.14622750785156977,
+              0.16893100964342944,
+              0.11388424030521002,
+              0.12055926508557419,
+              0.12815272323131494,
+              0.12623237553796307,
+              0.18074096357669922,
+              0.15512271410255568,
+              0.17351346504293846,
+              0.13897227441968302
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": true,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 0
+          },
+          "graph_tokens": {
+            "total": 17676,
+            "captured": 0,
+            "padded": 0
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "full",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": false,
+            "async_cpu": false,
+            "graph_sizes": [],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "cap",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": null,
+            "offload_index_jit_warmed": false,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": true,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 0
+            },
+            "graph_tokens": {
+              "total": 17676,
+              "captured": 0,
+              "padded": 0
+            }
+          },
+          "rollout_s": 27.471190214157104,
+          "iterations": 2064,
+          "drafted": 0,
+          "accepted": 0
+        },
+        "fast": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.17901934215197024,
+            "tokens": 16384,
+            "per_sequence": [
+              0.291537447411965,
+              0.1861847550699025,
+              0.2680436065638387,
+              0.27638977794574454,
+              0.20305869356120598,
+              0.1398313963338243,
+              0.18122790880671064,
+              0.14943619091365828,
+              0.11098179782723397,
+              0.12963222219727044,
+              0.12995071406707204,
+              0.1126023463162965,
+              0.16999759713855747,
+              0.13981579148971796,
+              0.1834736286559924,
+              0.19214560013253323
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 0,
+            "restore_pages": 0,
+            "parked_requests": 0,
+            "normal_restores": 0,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 0
+          },
+          "graph_tokens": {
+            "total": 17692,
+            "captured": 17692,
+            "padded": 1126
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "full",
+            "draft_length": 8,
+            "kv_capacity": 32768,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 3758096384,
+            "kv_host_bytes": 5637144576,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": null,
+            "offload_index_jit_warmed": false,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 0,
+              "restore_pages": 0,
+              "parked_requests": 0,
+              "normal_restores": 0,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 0
+            },
+            "graph_tokens": {
+              "total": 17692,
+              "captured": 17692,
+              "padded": 1126
+            }
+          },
+          "rollout_s": 5.973237991333008,
+          "iterations": 2066,
+          "drafted": 0,
+          "accepted": 0
+        },
+        "fast-pressure": {
+          "n": 16,
+          "tokens": 16384,
+          "stop_count": 0,
+          "nll": {
+            "nll_per_token": 0.1820354765100061,
+            "tokens": 16384,
+            "per_sequence": [
+              0.2452651037948687,
+              0.27686897491964735,
+              0.3576713034702182,
+              0.32066115076941004,
+              0.1375436681728508,
+              0.1878784891996978,
+              0.13047430602754723,
+              0.1355621230003754,
+              0.11710563220774109,
+              0.15380494632475683,
+              0.13768416876180467,
+              0.11938498081943744,
+              0.15456484173642657,
+              0.14236367645620404,
+              0.145197405612786,
+              0.15053685288632535
+            ]
+          },
+          "admission": {
+            "policy": "bounded-lifo-v2",
+            "reserve_full_cap": false,
+            "offload_pages": 8266,
+            "restore_pages": 8266,
+            "parked_requests": 20,
+            "normal_restores": 20,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_resident_requests": 8,
+            "peak_live_requests": 8,
+            "peak_reserved_pages": 9052,
+            "peak_verify_kv": 0
+          },
+          "graph_tokens": {
+            "total": 17692,
+            "captured": 16302,
+            "padded": 2132
+          },
+          "engine": {
+            "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+            "model": "christykl/sparsespec-grpo-baseline",
+            "revision": "step-000",
+            "seed": 0,
+            "kv_cache": "full",
+            "draft_length": 8,
+            "kv_capacity": 4096,
+            "budget_ratio": 0.05,
+            "num_min_budget": 128,
+            "max_num_seqs": 8,
+            "chunk_size": 64,
+            "max_model_len": 2048,
+            "kv_gpu_bytes": 469762048,
+            "kv_host_bytes": 704643072,
+            "prefix_caching": false,
+            "cuda_graphs": true,
+            "async_cpu": true,
+            "graph_sizes": [
+              1,
+              2,
+              4,
+              8,
+              16
+            ],
+            "admission_policy": "bounded-lifo-v2",
+            "reserve": "none",
+            "weight_sync": "inplace",
+            "host_page_freelist": "checked-byteflags-v1",
+            "selected_page_relocation": null,
+            "offload_index_jit_warmed": false,
+            "log_unit": "scheduler iteration; proposals counted on verification",
+            "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+            "admission": {
+              "policy": "bounded-lifo-v2",
+              "reserve_full_cap": false,
+              "offload_pages": 8266,
+              "restore_pages": 8266,
+              "parked_requests": 20,
+              "normal_restores": 20,
+              "spec_restores": 0,
+              "spec_offload_pages": 0,
+              "peak_resident_requests": 8,
+              "peak_live_requests": 8,
+              "peak_reserved_pages": 9052,
+              "peak_verify_kv": 0
+            },
+            "graph_tokens": {
+              "total": 17692,
+              "captured": 16302,
+              "padded": 2132
+            }
+          },
+          "rollout_s": 9.287903308868408,
+          "iterations": 3121,
+          "drafted": 0,
+          "accepted": 0
+        }
+      },
+      "checks": {
+        "reference_plausible": {
+          "nll_per_token": 0.1836471980904578,
+          "pass": true
+        },
+        "fast": {
+          "gap": -0.004627855938487552,
+          "tolerance": 0.08,
+          "pass": true,
+          "worst_sequence_nll": 0.291537447411965,
+          "reference_worst_sequence_nll": 0.37800361573593866,
+          "fast_acceptance": null,
+          "reference_acceptance": null
+        },
+        "fast-pressure": {
+          "gap": -0.0016117215804516971,
+          "tolerance": 0.08,
+          "pass": true,
+          "worst_sequence_nll": 0.3576713034702182,
+          "reference_worst_sequence_nll": 0.37800361573593866,
+          "fast-pressure_acceptance": null,
+          "reference_acceptance": null
+        }
+      }
+    }
+  },
+  "interpretation": "Corruption smoke checks with a coarse tolerance; not an RQ4 equivalence result.",
+  "prompts_sha": "0ff6abfa3c63b945",
+  "failures": [
+    "sparse/weight_freshness"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/root/ssgrpo/engine/sparsespec_fastmode.py\", line 217, in run_fast_validation\n    raise RuntimeError(f\"Fast-mode validation failed: {failures}\")\nRuntimeError: Fast-mode validation failed: ['sparse/weight_freshness']\n",
+  "finished": 1796026964.6554213
+}

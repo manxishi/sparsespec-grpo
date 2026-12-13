@@ -1,0 +1,86 @@
+{
+  "inputs": {
+    "train_steps": "1-10",
+    "train_reward_mean": 0.84375,
+    "train_frac_groups_all_equal_n8": 0.7375,
+    "beta_fit_train": [
+      0.5524240123490228,
+      0.10230074302759683
+    ],
+    "heldout_acc_step0_1sample": 0.89,
+    "beta_heldout": [
+      0.5827050322851915,
+      0.07201972309142815
+    ],
+    "heldout_nll_per_token_mean": 0.23865004974632223,
+    "heldout_nll_per_token_sd": 0.06242707450310966,
+    "heldout_len_mean": 5671.715,
+    "heldout_len_sd": 3918.712862185271,
+    "heldout_trunc_rate": 0.035,
+    "n_prompts": 200,
+    "alpha": 0.05,
+    "power": 0.8
+  },
+  "by_samples_per_prompt": {
+    "4": {
+      "acc": {
+        "sd_diff": 0.13916910971733865,
+        "mde": 0.028915711466044925,
+        "power_at_2pt": 0.2955161490668869,
+        "power_at_3pt": 0.8357312238363215
+      },
+      "nll_per_token": {
+        "sd_diff_upper": 0.044142607710786666,
+        "mde_upper": 0.009171682642192635
+      },
+      "mean_len": {
+        "sd_diff_upper": 2770.94843837415,
+        "mde_upper": 575.7308191023967
+      },
+      "truncation": {
+        "sd_diff_upper": 0.12995191418367025,
+        "mde_upper": 0.02700061861879602
+      }
+    },
+    "8": {
+      "acc": {
+        "sd_diff": 0.0984074212128248,
+        "mde": 0.02044649566047397,
+        "power_at_2pt": 0.7767163946229452,
+        "power_at_3pt": 0.9915188025413
+      },
+      "nll_per_token": {
+        "sd_diff_upper": 0.03121353725155483,
+        "mde_upper": 0.006485358991185362
+      },
+      "mean_len": {
+        "sd_diff_upper": 1959.3564310926356,
+        "mde_upper": 407.1031663253902
+      },
+      "truncation": {
+        "sd_diff_upper": 0.09188987974744553,
+        "mde_upper": 0.01909232052158242
+      }
+    },
+    "16": {
+      "acc": {
+        "sd_diff": 0.06958455485866932,
+        "mde": 0.014457855733022463,
+        "power_at_2pt": 0.983235350887502,
+        "power_at_3pt": 0.999985384945568
+      },
+      "nll_per_token": {
+        "sd_diff_upper": 0.022071303855393333,
+        "mde_upper": 0.004585841321096317
+      },
+      "mean_len": {
+        "sd_diff_upper": 1385.474219187075,
+        "mde_upper": 287.86540955119835
+      },
+      "truncation": {
+        "sd_diff_upper": 0.06497595709183512,
+        "mde_upper": 0.01350030930939801
+      }
+    }
+  }
+}

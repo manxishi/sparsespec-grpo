@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "n_samples": 200,
+    "n_tokens": 1134343,
+    "sample_seed": 1234,
+    "prompts": "rq4_heldout[:200]",
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_tokens": 16384
+    }
+  },
+  "summary": {
+    "0": {
+      "nll_per_token": 0.25542106135493564,
+      "kl_per_token": 0.0,
+      "kl_per_seq_mean": 0.0,
+      "kl_per_seq_median": 0.0
+    },
+    "25": {
+      "nll_per_token": 0.2561540933081223,
+      "kl_per_token": 0.0007330319531866358,
+      "kl_per_seq_mean": 4.157548324367682,
+      "kl_per_seq_median": 3.4981022326228413
+    },
+    "50": {
+      "nll_per_token": 0.25643046652758406,
+      "kl_per_token": 0.0010094051726484143,
+      "kl_per_seq_mean": 5.7250584587874895,
+      "kl_per_seq_median": 4.683124377716183
+    },
+    "75": {
+      "nll_per_token": 0.2566858765954688,
+      "kl_per_token": 0.0012648152405331792,
+      "kl_per_seq_mean": 7.173671571960492,
+      "kl_per_seq_median": 5.652313337012032
+    },
+    "100": {
+      "nll_per_token": 0.25717263533911755,
+      "kl_per_token": 0.001751573984181909,
+      "kl_per_seq_mean": 9.934428439694232,
+      "kl_per_seq_median": 7.188788934731974
+    }
+  }
+}

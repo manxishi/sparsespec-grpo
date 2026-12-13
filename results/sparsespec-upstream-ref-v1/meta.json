@@ -1,0 +1,404 @@
+{
+  "status": "completed",
+  "kind": "upstream-reference-speed",
+  "git_sha": "1b4c0b02e47f59734d48a88d93439ec1b5337250",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "started": 1796023566.5198436,
+  "gpu_requested": "H100!",
+  "command": "modal run --detach modal_app/sparsespec.py::upstream_reference --run sparsespec-upstream-ref-v1",
+  "upstream": {
+    "commit": "5c9616c9af109ecec0fdf193221d3f5be6f05922",
+    "image_patch_version": 1,
+    "entry": "serve.run.run_inference",
+    "seed": 330,
+    "python_optimize": 1,
+    "compat_shims": [
+      "ModelArgs.from_name reads the repo's raw config.json (transformers 5 nests rope_theta)"
+    ]
+  },
+  "upstream_kwargs": {
+    "model_name": "Qwen/Qwen3-1.7B",
+    "max_batch_size": 128,
+    "tp_ranks": 1,
+    "mem_fraction": 0.88,
+    "dtype": "bfloat16",
+    "admit_policy": "offloading",
+    "batch_policy": "greedy",
+    "chunk_size": 256,
+    "clip_length": 17408,
+    "spec_stride": 8,
+    "budget_ratio": 0.05,
+    "num_min_budget": 128,
+    "temperature": 1.0
+  },
+  "arm_timeout_s": 1500.0,
+  "sampling": {
+    "n": 8,
+    "temperature": 1.0,
+    "max_tokens": 16384
+  },
+  "arms": [
+    {
+      "label": "pillar-graph-async",
+      "kv_cache": "pillar",
+      "cuda_graph": true,
+      "async_cpu": true,
+      "status": "done",
+      "kwargs": {
+        "model_name": "Qwen/Qwen3-1.7B",
+        "max_batch_size": 128,
+        "tp_ranks": 1,
+        "mem_fraction": 0.88,
+        "dtype": "bfloat16",
+        "admit_policy": "offloading",
+        "batch_policy": "greedy",
+        "chunk_size": 256,
+        "clip_length": 17408,
+        "spec_stride": 8,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "temperature": 1.0,
+        "kv_cache": "pillar",
+        "cuda_graph": true,
+        "async_cpu": true
+      },
+      "cgroup_before": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      },
+      "whole_arm_memory": {
+        "mem/gpu_peak_gb": 77.96466064453125,
+        "mem/host_rss_peak_gb": 160.04482650756836,
+        "mem/n_samples": 451
+      },
+      "benchmark_table": "Benchmarking Results:\n+-----------------------------+------------------+\n| Metric                      |            Value |\n+=============================+==================+\n| time (s)                    |    150.549       |\n+-----------------------------+------------------+\n| Finished Requests           |    128           |\n+-----------------------------+------------------+\n| Total Input Tokens          |  13200           |\n+-----------------------------+------------------+\n| Total Output Tokens         | 847985           |\n+-----------------------------+------------------+\n| Avg. Input Tokens           |    103.12        |\n+-----------------------------+------------------+\n| Avg. Output Tokens          |   6624.88        |\n+-----------------------------+------------------+\n| Input Throughput (tok/s)    |     87.68        |\n+-----------------------------+------------------+\n| Output Throughput (tok/s)   |   5632.62        |\n+-----------------------------+------------------+\n| Total Throughput (tok/s)    |   5720.3         |\n+-----------------------------+------------------+\n| Graph Captured Tokens       |      2.19313e+06 |\n+-----------------------------+------------------+\n| Graph Padded Tokens         | 809169           |\n+-----------------------------+------------------+\n| Graph Captured Ratio        |    100           |\n+-----------------------------+------------------+\n| Graph Padded Ratio          |     36.9         |\n+-----------------------------+------------------+\n| Accepted Speculative Tokens | 719976           |\n+-----------------------------+------------------+\n| Total Speculative Tokens    |      1.02583e+06 |\n+-----------------------------+------------------+\n| Acceptance Rate             |     70.18        |\n+-----------------------------+------------------+\n",
+      "process_start": 1796023572.6386192,
+      "run_start": 1796023647.785821,
+      "run_end": 1796023798.3343706,
+      "init_s": 75.14720177650452,
+      "engine_s": 150.5485496520996,
+      "python_optimize": 1,
+      "summary": {
+        "n_samples": 128,
+        "engine_s": 150.5485496520996,
+        "tokens_raw": 847985,
+        "tokens_per_s_raw": 5632.634800930304,
+        "tokens_trimmed": 847923,
+        "tokens_per_s_trimmed": 5632.222973648385,
+        "len_mean_trimmed": 6624.3984375,
+        "stop_count": 0,
+        "length_count": 13,
+        "eos_stripped_count": 115,
+        "overshoot_tokens": 62,
+        "reward_mean": 0.7578125
+      },
+      "iterations": {
+        "iterations": 24169,
+        "logged_s": 150.52339100837708,
+        "mean_iteration_ms": 6.228210485285381,
+        "median_iteration_ms": 6.362676620483398,
+        "max_iteration_s": 0.5225191116333008,
+        "resident_time_mean": 54.353145328890726,
+        "resident_max": 128,
+        "parked_max": 0,
+        "drafted": 1025834,
+        "accepted": 719976,
+        "acceptance": 0.7018445479483035
+      },
+      "first_iteration_s": 0.02440333366394043,
+      "measured_gpu_utilization": {
+        "n_samples": 298,
+        "mean_percent": 95.78187919463087,
+        "min_percent": 0,
+        "max_percent": 99
+      },
+      "cgroup_after": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      }
+    },
+    {
+      "label": "full-graph-async",
+      "kv_cache": "full",
+      "cuda_graph": true,
+      "async_cpu": true,
+      "status": "done",
+      "kwargs": {
+        "model_name": "Qwen/Qwen3-1.7B",
+        "max_batch_size": 128,
+        "tp_ranks": 1,
+        "mem_fraction": 0.88,
+        "dtype": "bfloat16",
+        "admit_policy": "offloading",
+        "batch_policy": "greedy",
+        "chunk_size": 256,
+        "clip_length": 17408,
+        "spec_stride": 8,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "temperature": 1.0,
+        "kv_cache": "full",
+        "cuda_graph": true,
+        "async_cpu": true
+      },
+      "cgroup_before": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      },
+      "whole_arm_memory": {
+        "mem/gpu_peak_gb": 76.09161376953125,
+        "mem/host_rss_peak_gb": 160.00306701660156,
+        "mem/n_samples": 555
+      },
+      "benchmark_table": "Benchmarking Results:\n+-----------------------------+---------------------+\n| Metric                      | Value               |\n+=============================+=====================+\n| time (s)                    | 214.7391            |\n+-----------------------------+---------------------+\n| Finished Requests           | 128                 |\n+-----------------------------+---------------------+\n| Total Input Tokens          | 13200               |\n+-----------------------------+---------------------+\n| Total Output Tokens         | 862648              |\n+-----------------------------+---------------------+\n| Avg. Input Tokens           | 103.12              |\n+-----------------------------+---------------------+\n| Avg. Output Tokens          | 6739.44             |\n+-----------------------------+---------------------+\n| Input Throughput (tok/s)    | 61.47               |\n+-----------------------------+---------------------+\n| Output Throughput (tok/s)   | 4017.19             |\n+-----------------------------+---------------------+\n| Total Throughput (tok/s)    | 4078.66             |\n+-----------------------------+---------------------+\n| Graph Captured Tokens       | 875720              |\n+-----------------------------+---------------------+\n| Graph Padded Tokens         | 284088              |\n+-----------------------------+---------------------+\n| Graph Captured Ratio        | 100.00              |\n+-----------------------------+---------------------+\n| Graph Padded Ratio          | 32.44               |\n+-----------------------------+---------------------+\n| Accepted Speculative Tokens | N/A (BaseScheduler) |\n+-----------------------------+---------------------+\n| Total Speculative Tokens    | N/A (BaseScheduler) |\n+-----------------------------+---------------------+\n| Acceptance Rate             | N/A (BaseScheduler) |\n+-----------------------------+---------------------+\n",
+      "process_start": 1796023805.1755712,
+      "run_start": 1796023869.8290412,
+      "run_end": 1796024084.5677247,
+      "init_s": 64.65347003936768,
+      "engine_s": 214.73868346214294,
+      "python_optimize": 1,
+      "summary": {
+        "n_samples": 128,
+        "engine_s": 214.73868346214294,
+        "tokens_raw": 862520,
+        "tokens_per_s_raw": 4016.602812748718,
+        "tokens_trimmed": 862510,
+        "tokens_per_s_trimmed": 4016.5562445205874,
+        "len_mean_trimmed": 6738.359375,
+        "stop_count": 118,
+        "length_count": 10,
+        "eos_stripped_count": 0,
+        "overshoot_tokens": 10,
+        "reward_mean": 0.734375
+      },
+      "iterations": {
+        "iterations": 16454,
+        "logged_s": 214.67527389526367,
+        "mean_iteration_ms": 13.047789089847667,
+        "median_iteration_ms": 12.862205505371094,
+        "max_iteration_s": 0.11023926734924316,
+        "resident_time_mean": 50.610427987208006,
+        "resident_max": 128,
+        "parked_max": 0,
+        "drafted": 0,
+        "accepted": 0,
+        "acceptance": null
+      },
+      "first_iteration_s": 0.06253623962402344,
+      "measured_gpu_utilization": {
+        "n_samples": 424,
+        "mean_percent": 98.63443396226415,
+        "min_percent": 18,
+        "max_percent": 100
+      },
+      "cgroup_after": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      }
+    },
+    {
+      "label": "pillar-graph-sync",
+      "kv_cache": "pillar",
+      "cuda_graph": true,
+      "async_cpu": false,
+      "status": "done",
+      "kwargs": {
+        "model_name": "Qwen/Qwen3-1.7B",
+        "max_batch_size": 128,
+        "tp_ranks": 1,
+        "mem_fraction": 0.88,
+        "dtype": "bfloat16",
+        "admit_policy": "offloading",
+        "batch_policy": "greedy",
+        "chunk_size": 256,
+        "clip_length": 17408,
+        "spec_stride": 8,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "temperature": 1.0,
+        "kv_cache": "pillar",
+        "cuda_graph": true,
+        "async_cpu": false
+      },
+      "cgroup_before": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      },
+      "whole_arm_memory": {
+        "mem/gpu_peak_gb": 76.97442626953125,
+        "mem/host_rss_peak_gb": 160.33753204345703,
+        "mem/n_samples": 535
+      },
+      "benchmark_table": "Benchmarking Results:\n+-----------------------------+------------------+\n| Metric                      |            Value |\n+=============================+==================+\n| time (s)                    |    204.958       |\n+-----------------------------+------------------+\n| Finished Requests           |    128           |\n+-----------------------------+------------------+\n| Total Input Tokens          |  13200           |\n+-----------------------------+------------------+\n| Total Output Tokens         | 837248           |\n+-----------------------------+------------------+\n| Avg. Input Tokens           |    103.12        |\n+-----------------------------+------------------+\n| Avg. Output Tokens          |   6541           |\n+-----------------------------+------------------+\n| Input Throughput (tok/s)    |     64.4         |\n+-----------------------------+------------------+\n| Output Throughput (tok/s)   |   4084.98        |\n+-----------------------------+------------------+\n| Total Throughput (tok/s)    |   4149.38        |\n+-----------------------------+------------------+\n| Graph Captured Tokens       |      2.17126e+06 |\n+-----------------------------+------------------+\n| Graph Padded Tokens         | 687284           |\n+-----------------------------+------------------+\n| Graph Captured Ratio        |    100           |\n+-----------------------------+------------------+\n| Graph Padded Ratio          |     31.65        |\n+-----------------------------+------------------+\n| Accepted Speculative Tokens | 710528           |\n+-----------------------------+------------------+\n| Total Speculative Tokens    |      1.01555e+06 |\n+-----------------------------+------------------+\n| Acceptance Rate             |     69.96        |\n+-----------------------------+------------------+\n",
+      "process_start": 1796024092.584716,
+      "run_start": 1796024156.1382582,
+      "run_end": 1796024361.095629,
+      "init_s": 63.553542137145996,
+      "engine_s": 204.95737075805664,
+      "python_optimize": 1,
+      "summary": {
+        "n_samples": 128,
+        "engine_s": 204.95737075805664,
+        "tokens_raw": 837248,
+        "tokens_per_s_raw": 4084.986048090631,
+        "tokens_trimmed": 837192,
+        "tokens_per_s_trimmed": 4084.7128205419317,
+        "len_mean_trimmed": 6540.5625,
+        "stop_count": 0,
+        "length_count": 12,
+        "eos_stripped_count": 116,
+        "overshoot_tokens": 56,
+        "reward_mean": 0.765625
+      },
+      "iterations": {
+        "iterations": 22043,
+        "logged_s": 204.937260389328,
+        "mean_iteration_ms": 9.297580092066418,
+        "median_iteration_ms": 9.667396545410156,
+        "max_iteration_s": 0.04283571243286133,
+        "resident_time_mean": 55.65811005453103,
+        "resident_max": 128,
+        "parked_max": 0,
+        "drafted": 1015552,
+        "accepted": 710528,
+        "acceptance": 0.6996470884799597
+      },
+      "first_iteration_s": 0.019303560256958008,
+      "measured_gpu_utilization": {
+        "n_samples": 405,
+        "mean_percent": 69.99506172839506,
+        "min_percent": 0,
+        "max_percent": 75
+      },
+      "cgroup_after": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      }
+    },
+    {
+      "label": "pillar-eager-sync",
+      "kv_cache": "pillar",
+      "cuda_graph": false,
+      "async_cpu": false,
+      "status": "done",
+      "kwargs": {
+        "model_name": "Qwen/Qwen3-1.7B",
+        "max_batch_size": 128,
+        "tp_ranks": 1,
+        "mem_fraction": 0.88,
+        "dtype": "bfloat16",
+        "admit_policy": "offloading",
+        "batch_policy": "greedy",
+        "chunk_size": 256,
+        "clip_length": 17408,
+        "spec_stride": 8,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "temperature": 1.0,
+        "kv_cache": "pillar",
+        "cuda_graph": false,
+        "async_cpu": false
+      },
+      "cgroup_before": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      },
+      "whole_arm_memory": {
+        "mem/gpu_peak_gb": 79.18145751953125,
+        "mem/host_rss_peak_gb": 160.26842880249023,
+        "mem/n_samples": 793
+      },
+      "benchmark_table": "Benchmarking Results:\n+-----------------------------+------------------+\n| Metric                      |            Value |\n+=============================+==================+\n| time (s)                    |    345.108       |\n+-----------------------------+------------------+\n| Finished Requests           |    128           |\n+-----------------------------+------------------+\n| Total Input Tokens          |  13200           |\n+-----------------------------+------------------+\n| Total Output Tokens         | 842175           |\n+-----------------------------+------------------+\n| Avg. Input Tokens           |    103.12        |\n+-----------------------------+------------------+\n| Avg. Output Tokens          |   6579.49        |\n+-----------------------------+------------------+\n| Input Throughput (tok/s)    |     38.25        |\n+-----------------------------+------------------+\n| Output Throughput (tok/s)   |   2440.32        |\n+-----------------------------+------------------+\n| Total Throughput (tok/s)    |   2478.57        |\n+-----------------------------+------------------+\n| Graph Captured Tokens       |      0           |\n+-----------------------------+------------------+\n| Graph Padded Tokens         |      0           |\n+-----------------------------+------------------+\n| Graph Captured Ratio        |      0           |\n+-----------------------------+------------------+\n| Graph Padded Ratio          |      0           |\n+-----------------------------+------------------+\n| Accepted Speculative Tokens | 715180           |\n+-----------------------------+------------------+\n| Total Speculative Tokens    |      1.01766e+06 |\n+-----------------------------+------------------+\n| Acceptance Rate             |     70.28        |\n+-----------------------------+------------------+\n",
+      "process_start": 1796024368.1070976,
+      "run_start": 1796024422.2712219,
+      "run_end": 1796024767.3789213,
+      "init_s": 54.16412425041199,
+      "engine_s": 345.1076993942261,
+      "python_optimize": 1,
+      "summary": {
+        "n_samples": 128,
+        "engine_s": 345.1076993942261,
+        "tokens_raw": 842175,
+        "tokens_per_s_raw": 2440.3251549539036,
+        "tokens_trimmed": 842102,
+        "tokens_per_s_trimmed": 2440.1136267842103,
+        "len_mean_trimmed": 6578.921875,
+        "stop_count": 0,
+        "length_count": 14,
+        "eos_stripped_count": 114,
+        "overshoot_tokens": 73,
+        "reward_mean": 0.765625
+      },
+      "iterations": {
+        "iterations": 21922,
+        "logged_s": 344.2291498184204,
+        "mean_iteration_ms": 15.703168186598258,
+        "median_iteration_ms": 15.498161315917969,
+        "max_iteration_s": 0.10385870933532715,
+        "resident_time_mean": 53.5286692036725,
+        "resident_max": 128,
+        "parked_max": 0,
+        "drafted": 1017656,
+        "accepted": 715180,
+        "acceptance": 0.7027718600391488
+      },
+      "first_iteration_s": 0.8777256011962891,
+      "measured_gpu_utilization": {
+        "n_samples": 682,
+        "mean_percent": 45.543988269794724,
+        "min_percent": 0,
+        "max_percent": 53
+      },
+      "cgroup_after": {
+        "memory.current": null,
+        "memory.peak": null,
+        "memory.max": null
+      }
+    }
+  ],
+  "interpretation": "Diagnostic reference speed of unmodified upstream scheduling. Not research samples: seed 330, upstream EOS/cap handling, and its own memory budget.",
+  "prompts_sha": "28301ff68204e563",
+  "baseline_summary": {
+    "len/mean": 6920.1484375,
+    "len/p50": 5672,
+    "len/p90": 15822,
+    "len/max": 16384,
+    "len/truncation_rate": 0.09375,
+    "time/rollout_s": 210.8386263847351,
+    "time/rollout_full_batch_s": 127.76610493659973,
+    "time/rollout_tail_s": 83.07250881195068,
+    "rollout/tokens_per_s": 4201.2178469785895,
+    "rollout/full_batch_tokens_per_s": 5812.050076727983,
+    "rollout/tail_tokens_per_s": 1723.7471462929989,
+    "rollout/decode_steps": 16386,
+    "rollout/tail_steps": 6858,
+    "rollout/tail_ms_per_step": 12.113226715070091,
+    "n_prompts": 16,
+    "n": 8,
+    "n_samples": 128,
+    "tokens_total": 885779,
+    "reward/mean": 0.7578125,
+    "reward/frac_prompts_all_equal": 0.75,
+    "mem/gpu_peak_gb": 71.915771484375,
+    "mem/host_rss_peak_gb": 14.558609008789062,
+    "mem/n_samples": 420,
+    "time/reward_s": 0.7394325733184814,
+    "engine_init_s": 71.3893551826477
+  },
+  "env": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "1b4c0b02e47f59734d48a88d93439ec1b5337250",
+    "modal_gpu_pin": "H100!"
+  },
+  "finished": 1796024772.5101197
+}

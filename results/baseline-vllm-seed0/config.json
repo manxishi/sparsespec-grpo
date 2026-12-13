@@ -1,0 +1,68 @@
+{
+  "engine": {
+    "name": "vllm",
+    "version": "0.33.0"
+  },
+  "env": {
+    "cuda": "13.0",
+    "git_sha": "ea8e701",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB\nNVIDIA H100 80GB HBM3, 81559 MiB",
+    "modal_gpu_pin": "H100!:2",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.20.2",
+    "vllm": "0.33.0"
+  },
+  "fixed": {
+    "AIME24_DATASET": "HuggingFaceH4/aime_2024",
+    "ENABLE_THINKING": true,
+    "EVAL_TEMPERATURE": 0.6,
+    "EVAL_TOP_K": 20,
+    "EVAL_TOP_P": 0.95,
+    "MATH500_DATASET": "HuggingFaceH4/MATH-500",
+    "MAX_MODEL_LEN": 17408,
+    "MAX_PROMPT_TOKENS": 1024,
+    "MAX_RESPONSE_TOKENS": 16384,
+    "MODEL_ID": "Qwen/Qwen3-1.7B",
+    "PROMPTS_PER_STEP": 16,
+    "PROMPT_SUFFIX": "\n\nPlease reason step by step, and put your final answer within \\boxed{}.",
+    "ROLLOUTS_PER_STEP": 128,
+    "ROLLOUT_TEMPERATURE": 1,
+    "ROLLOUT_TOP_K": -1,
+    "ROLLOUT_TOP_P": 1,
+    "SAMPLES_PER_PROMPT": 8,
+    "TAIL_ACTIVE_FRACTION": 0.25,
+    "TRAIN_DATASET": "EleutherAI/hendrycks_math",
+    "TRAIN_LEVELS": [
+      "Level 3",
+      "Level 4",
+      "Level 5"
+    ]
+  },
+  "run": "baseline-vllm-seed0",
+  "train": {
+    "adv_eps": 1e-06,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "export_steps": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "grad_clip": 1,
+    "kl_beta": 0,
+    "logprob_chunk": 1024,
+    "loss_agg": "token-mean",
+    "lr": 1e-06,
+    "max_tokens": 16384,
+    "prompts_per_step": 16,
+    "resume_every": 10,
+    "samples_per_prompt": 8,
+    "seed": 0,
+    "steps": 100,
+    "weight_decay": 0
+  }
+}

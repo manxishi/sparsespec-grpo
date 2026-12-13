@@ -1,0 +1,248 @@
+{
+  "status": "passed",
+  "kind": "cache-pressure-smoke",
+  "git_sha": "dd8bffded786c7e6f6a62b7b8108b86ca79e80a8",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "started": 1796014505.0015914,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu128",
+  "seed": 0,
+  "n": 2,
+  "temperature": 1.0,
+  "modes": {
+    "sparse": {
+      "engine": {
+        "engine": "sparsespec-5c9616c9af10-patch1-adapter3",
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000",
+        "seed": 0,
+        "kv_cache": "sparse",
+        "draft_length": 8,
+        "kv_capacity": 512,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "max_num_seqs": 4,
+        "chunk_size": 16,
+        "max_model_len": 1024,
+        "kv_gpu_bytes": 58720256,
+        "kv_host_bytes": 88080384,
+        "prefix_caching": false,
+        "cuda_graphs": false,
+        "async_cpu": false,
+        "admission_policy": "bounded-lifo-v1",
+        "host_page_freelist": "checked-byteflags-v1",
+        "offload_index_jit_warmed": true,
+        "log_unit": "scheduler iteration; proposals counted on verification",
+        "acceptance_scope": "all verified proposals, including any beyond output EOS/cap"
+      },
+      "roundtrip": {
+        "identical": true,
+        "offload_pages": 7,
+        "restore_pages": 7,
+        "spec_offload_pages": 0
+      },
+      "scenarios": {
+        "prefill": {
+          "prompts_sha": "78786ddbbc918339",
+          "prompt_tokens": [
+            352,
+            352
+          ],
+          "max_tokens": 128,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 432,
+            "restore_pages": 432,
+            "parked_requests": 3,
+            "normal_restores": 3,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 978
+          },
+          "tokens": 512,
+          "drafted": 484
+        },
+        "decode": {
+          "prompts_sha": "f5f825fb51c43adb",
+          "prompt_tokens": [
+            99,
+            98
+          ],
+          "max_tokens": 384,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 645,
+            "restore_pages": 645,
+            "parked_requests": 3,
+            "normal_restores": 0,
+            "spec_restores": 3,
+            "spec_offload_pages": 645,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 984
+          },
+          "tokens": 1536,
+          "drafted": 1611
+        }
+      }
+    },
+    "full": {
+      "engine": {
+        "engine": "sparsespec-5c9616c9af10-patch1-adapter3",
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000",
+        "seed": 0,
+        "kv_cache": "full",
+        "draft_length": 8,
+        "kv_capacity": 512,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "max_num_seqs": 4,
+        "chunk_size": 16,
+        "max_model_len": 1024,
+        "kv_gpu_bytes": 58720256,
+        "kv_host_bytes": 88080384,
+        "prefix_caching": false,
+        "cuda_graphs": false,
+        "async_cpu": false,
+        "admission_policy": "bounded-lifo-v1",
+        "host_page_freelist": "checked-byteflags-v1",
+        "offload_index_jit_warmed": false,
+        "log_unit": "scheduler iteration; proposals counted on verification",
+        "acceptance_scope": "all verified proposals, including any beyond output EOS/cap"
+      },
+      "roundtrip": {
+        "identical": true,
+        "offload_pages": 7,
+        "restore_pages": 7,
+        "spec_offload_pages": 0
+      },
+      "scenarios": {
+        "prefill": {
+          "prompts_sha": "78786ddbbc918339",
+          "prompt_tokens": [
+            352,
+            352
+          ],
+          "max_tokens": 128,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 432,
+            "restore_pages": 432,
+            "parked_requests": 3,
+            "normal_restores": 3,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 978
+          },
+          "tokens": 512,
+          "drafted": 0
+        },
+        "decode": {
+          "prompts_sha": "f5f825fb51c43adb",
+          "prompt_tokens": [
+            99,
+            98
+          ],
+          "max_tokens": 384,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 641,
+            "restore_pages": 641,
+            "parked_requests": 3,
+            "normal_restores": 3,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 984
+          },
+          "tokens": 1536,
+          "drafted": 0
+        }
+      }
+    },
+    "streaming": {
+      "engine": {
+        "engine": "sparsespec-5c9616c9af10-patch1-adapter3",
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000",
+        "seed": 0,
+        "kv_cache": "streaming",
+        "draft_length": 8,
+        "kv_capacity": 512,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "max_num_seqs": 4,
+        "chunk_size": 16,
+        "max_model_len": 1024,
+        "kv_gpu_bytes": 58720256,
+        "kv_host_bytes": 88080384,
+        "prefix_caching": false,
+        "cuda_graphs": false,
+        "async_cpu": false,
+        "admission_policy": "bounded-lifo-v1",
+        "host_page_freelist": "checked-byteflags-v1",
+        "offload_index_jit_warmed": true,
+        "log_unit": "scheduler iteration; proposals counted on verification",
+        "acceptance_scope": "all verified proposals, including any beyond output EOS/cap"
+      },
+      "roundtrip": {
+        "identical": true,
+        "offload_pages": 7,
+        "restore_pages": 7,
+        "spec_offload_pages": 0
+      },
+      "scenarios": {
+        "prefill": {
+          "prompts_sha": "78786ddbbc918339",
+          "prompt_tokens": [
+            352,
+            352
+          ],
+          "max_tokens": 128,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 432,
+            "restore_pages": 432,
+            "parked_requests": 3,
+            "normal_restores": 3,
+            "spec_restores": 0,
+            "spec_offload_pages": 0,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 978
+          },
+          "tokens": 512,
+          "drafted": 1076
+        },
+        "decode": {
+          "prompts_sha": "f5f825fb51c43adb",
+          "prompt_tokens": [
+            99,
+            98
+          ],
+          "max_tokens": 384,
+          "admission": {
+            "policy": "bounded-lifo-v1",
+            "offload_pages": 683,
+            "restore_pages": 683,
+            "parked_requests": 4,
+            "normal_restores": 0,
+            "spec_restores": 4,
+            "spec_offload_pages": 683,
+            "peak_live_requests": 2,
+            "peak_reserved_pages": 984
+          },
+          "tokens": 1536,
+          "drafted": 1828
+        }
+      }
+    }
+  },
+  "interpretation": "Small-cache stress smoke only; no performance or RQ4 claims.",
+  "finished": 1796014643.1459877
+}

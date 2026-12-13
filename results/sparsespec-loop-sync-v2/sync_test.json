@@ -1,0 +1,27 @@
+{
+  "n_tokens": 691,
+  "inplace_vs_cold": {
+    "mean": 0.0,
+    "median": 0.0,
+    "max": 0.0
+  },
+  "change_vllm": {
+    "mean": 0.3381566246909796,
+    "median": 0.010130345821380615,
+    "max": 9.6520357131958
+  },
+  "g0_vllm_vs_trainer_before": {
+    "mean": 0.030161524407217134,
+    "median": 8.84343171492219e-05,
+    "max": 0.6970562934875488
+  },
+  "g1_vllm_vs_trainer_after": {
+    "mean": 0.022048560989522424,
+    "median": 0.0002311980351805687,
+    "max": 0.4285240173339844
+  },
+  "cold_engine_s": 32.17253875732422,
+  "primary_pass": true,
+  "secondary_gap_growth": -0.00811296341769471,
+  "secondary_pass": true
+}

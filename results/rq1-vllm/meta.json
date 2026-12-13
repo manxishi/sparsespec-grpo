@@ -1,0 +1,83 @@
+{
+  "run": "rq1-vllm",
+  "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+  "engine": {
+    "name": "vllm",
+    "version": "0.33.0"
+  },
+  "env": {
+    "vllm": "0.33.0",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.20.2",
+    "cuda": "13.0",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "b5e1dc6",
+    "modal_gpu_pin": "H100!",
+    "command": "modal run --detach modal_app/bench.py --preset rq1-rerun"
+  },
+  "labels": {
+    "train-step1": {
+      "status": "done",
+      "spec": {
+        "run": "rq1-vllm",
+        "label": "train-step1",
+        "ckpt": 0,
+        "prompts": "train_step:1",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128
+        },
+        "save_resp_ids": false,
+        "log_step": 1
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "prompts_sha": "28301ff68204e563",
+      "engine_meta": {
+        "engine": "vllm-0.33.0",
+        "max_model_len": 17408,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-000"
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 6920.1484375,
+        "len/p50": 5672,
+        "len/p90": 15822,
+        "len/max": 16384,
+        "len/truncation_rate": 0.09375,
+        "time/rollout_s": 210.8386263847351,
+        "time/rollout_full_batch_s": 127.76610493659973,
+        "time/rollout_tail_s": 83.07250881195068,
+        "rollout/tokens_per_s": 4201.2178469785895,
+        "rollout/full_batch_tokens_per_s": 5812.050076727983,
+        "rollout/tail_tokens_per_s": 1723.7471462929989,
+        "rollout/decode_steps": 16386,
+        "rollout/tail_steps": 6858,
+        "rollout/tail_ms_per_step": 12.113226715070091,
+        "n_prompts": 16,
+        "n": 8,
+        "n_samples": 128,
+        "tokens_total": 885779,
+        "reward/mean": 0.7578125,
+        "reward/frac_prompts_all_equal": 0.75,
+        "mem/gpu_peak_gb": 71.915771484375,
+        "mem/host_rss_peak_gb": 14.558609008789062,
+        "mem/n_samples": 420,
+        "time/reward_s": 0.7394325733184814,
+        "engine_init_s": 71.3893551826477
+      },
+      "t_done": 1795912738.28974
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "dependency-and-kernel-smoke-test",
+  "date_utc": "2026-11-29",
+  "code_commit": "71741e6",
+  "command": ".venv/bin/modal run --detach --profile anniewang314 modal_app/sparsespec.py::main",
+  "run_url": "https://modal.com/apps/anniewang314/main/ap-XByl1yzrmAQbGlHSPrOSV8",
+  "image_id": "im-CzCRfQrRmmHKU5ncvdoLMv",
+  "status": "ok",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cuda_toolkit": "12.9.1",
+  "flashinfer": "0.2.14.post1",
+  "sparsespec_commit": "5c9616c9af109ecec0fdf193221d3f5be6f05922",
+  "flashinfer_commit": "fd1c44a4f76431e019f796ba561c786edf5e8e7f",
+  "raft_commit": "c12777506b609275681b95fb147d8625fc452345",
+  "rapids_cmake_commit": "84f8cf8386ac56e3f4f9400f44e752345d8c2997",
+  "patch_version": 1,
+  "qwen3_qk_norm": true,
+  "topk_compiled": true,
+  "sampling_max_abs_error": {
+    "0.65": 3.4924596548080444e-10,
+    "1.0": 2.9103830456733704e-11
+  },
+  "rejection_samples": 16384,
+  "rejection_target": [0.2, 0.3, 0.5],
+  "rejection_frequency": [0.1983642578125, 0.300048828125, 0.5015869140625],
+  "workspace_metered_cost_at_check_usd": "0.12029516",
+  "workspace_billed_cost_at_check_usd": "0",
+  "containers_running_after_check": 0,
+  "limitations": [
+    "No model weights loaded and no model-level output parity check performed.",
+    "One-token rejection distribution smoke test, not full multi-token verification coverage.",
+    "JIT cache is ephemeral, not baked into the generation image.",
+    "First attempt stopped on client disconnection; detached retry completed successfully.",
+    "Billing snapshot may lag actual usage."
+  ]
+}

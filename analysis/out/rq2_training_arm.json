@@ -1,0 +1,2049 @@
+{
+  "run": "sparsespec-seed0",
+  "pooled_acceptance": 0.7332762921010182,
+  "drafted": 28264934,
+  "n": 30,
+  "mean": 0.7341296659650266,
+  "min": 0.6986229461313986,
+  "max": 0.7738853043907138,
+  "thirds": [
+    0.7399196878471748,
+    0.7335604740123705,
+    0.7289088360355345
+  ],
+  "first_vs_last_third_welch_p": 0.1602384207405341,
+  "spearman_rho_vs_step": -0.23381535038932147,
+  "spearman_p": 0.2136589474925809,
+  "linear_change_over_run": -0.010522700948372508,
+  "linear_change_ci95": [
+    -0.029953981687365478,
+    0.008908579790620461
+  ],
+  "mean_abs_step_change": 0.015581431708772093,
+  "spearman_rho_vs_mean_len": -0.21913236929922134,
+  "spearman_p_vs_mean_len": 0.24464891217929427,
+  "position_trend": [
+    {
+      "from": 0,
+      "to": 80,
+      "n_steps": 30,
+      "spearman_rho_vs_step": 0.08609566184649611,
+      "spearman_p": 0.651002888107269
+    },
+    {
+      "from": 80,
+      "to": 180,
+      "n_steps": 30,
+      "spearman_rho_vs_step": 0.1296996662958843,
+      "spearman_p": 0.4945419476719742
+    },
+    {
+      "from": 180,
+      "to": 400,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.13705640311753947,
+      "spearman_p": 0.47016546012411825
+    },
+    {
+      "from": 400,
+      "to": 800,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.15061179087875418,
+      "spearman_p": 0.4269456096965034
+    },
+    {
+      "from": 800,
+      "to": 1600,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.26585094549499444,
+      "spearman_p": 0.15562114684291334
+    },
+    {
+      "from": 1600,
+      "to": 3200,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.0046718576195773085,
+      "spearman_p": 0.9804525192051992
+    },
+    {
+      "from": 3200,
+      "to": 6400,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.19688542825361513,
+      "spearman_p": 0.2970341522802546
+    },
+    {
+      "from": 6400,
+      "to": 16384,
+      "n_steps": 30,
+      "spearman_rho_vs_step": -0.17775305895439378,
+      "spearman_p": 0.3473524065934548
+    }
+  ],
+  "same_prompts_as_rq1": [
+    {
+      "step": 1,
+      "arm": 0.6986229461313986,
+      "rq1": 0.700047143404343,
+      "rq1_checkpoint": 0
+    },
+    {
+      "step": 26,
+      "arm": 0.7220474651127382,
+      "rq1": 0.7217585023893391,
+      "rq1_checkpoint": 25
+    }
+  ],
+  "per_step": [
+    {
+      "step": 1,
+      "mean_len": 6838.8203125,
+      "acceptance": 0.6986229461313986,
+      "full": 0.6891883775058187,
+      "tail": 0.7659416518704464,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8902,
+          "drafted": 9162,
+          "acceptance": 0.9716219166120934
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11211,
+          "drafted": 12288,
+          "acceptance": 0.912353515625
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24455,
+          "drafted": 29592,
+          "acceptance": 0.8264057853473912
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43758,
+          "drafted": 59912,
+          "acceptance": 0.7303712111096274
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86437,
+          "drafted": 127984,
+          "acceptance": 0.6753734841855232
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 136426,
+          "drafted": 209176,
+          "acceptance": 0.6522067541209317
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 183131,
+          "drafted": 275392,
+          "acceptance": 0.6649830060422961
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 247487,
+          "drafted": 338376,
+          "acceptance": 0.731396434735324
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "mean_len": 7814.4765625,
+      "acceptance": 0.7508318968649241,
+      "full": 0.7434632819223008,
+      "tail": 0.805918318888757,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8818,
+          "drafted": 9269,
+          "acceptance": 0.9513431869673104
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11255,
+          "drafted": 12288,
+          "acceptance": 0.9159342447916666
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24574,
+          "drafted": 29400,
+          "acceptance": 0.8358503401360544
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43962,
+          "drafted": 57960,
+          "acceptance": 0.7584886128364389
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86636,
+          "drafted": 119280,
+          "acceptance": 0.7263246143527834
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 151972,
+          "drafted": 216400,
+          "acceptance": 0.7022735674676525
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 234964,
+          "drafted": 320584,
+          "acceptance": 0.7329249120355351
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 290115,
+          "drafted": 370392,
+          "acceptance": 0.7832647573381715
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "mean_len": 7552.9609375,
+      "acceptance": 0.7278755813163834,
+      "full": 0.7217661192454629,
+      "tail": 0.784975180670122,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8835,
+          "drafted": 9241,
+          "acceptance": 0.9560653608916784
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11332,
+          "drafted": 12384,
+          "acceptance": 0.9150516795865633
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24403,
+          "drafted": 29600,
+          "acceptance": 0.8244256756756757
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43879,
+          "drafted": 58672,
+          "acceptance": 0.7478695118625579
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86526,
+          "drafted": 122776,
+          "acceptance": 0.7047468560630742
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 133224,
+          "drafted": 197864,
+          "acceptance": 0.6733109610641653
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 191441,
+          "drafted": 273688,
+          "acceptance": 0.699486276343866
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 320563,
+          "drafted": 422784,
+          "acceptance": 0.7582193271268544
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "mean_len": 6678.640625,
+      "acceptance": 0.73250944202307,
+      "full": 0.7330315588141536,
+      "tail": 0.7305860358498365,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8835,
+          "drafted": 9162,
+          "acceptance": 0.964309102815979
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11283,
+          "drafted": 12184,
+          "acceptance": 0.9260505581089954
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24565,
+          "drafted": 28984,
+          "acceptance": 0.8475365719017389
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44111,
+          "drafted": 56632,
+          "acceptance": 0.778905918915101
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 85240,
+          "drafted": 117960,
+          "acceptance": 0.7226178365547643
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 133775,
+          "drafted": 191896,
+          "acceptance": 0.6971223996331346
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 164007,
+          "drafted": 226944,
+          "acceptance": 0.722676078680203
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 253174,
+          "drafted": 346032,
+          "acceptance": 0.7316490960373607
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "mean_len": 6548.0,
+      "acceptance": 0.7356259534618236,
+      "full": 0.7285459604659287,
+      "tail": 0.7764675635110345,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8936,
+          "drafted": 9130,
+          "acceptance": 0.9787513691128149
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11225,
+          "drafted": 12192,
+          "acceptance": 0.9206856955380578
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24430,
+          "drafted": 29592,
+          "acceptance": 0.8255609624222763
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43968,
+          "drafted": 57960,
+          "acceptance": 0.758592132505176
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86324,
+          "drafted": 122840,
+          "acceptance": 0.7027352653858678
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 147903,
+          "drafted": 214192,
+          "acceptance": 0.6905159856577276
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 177399,
+          "drafted": 242912,
+          "acceptance": 0.7303015083651693
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 213146,
+          "drafted": 281136,
+          "acceptance": 0.7581597518638666
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "mean_len": 7637.875,
+      "acceptance": 0.7522477746537503,
+      "full": 0.7522174177911333,
+      "tail": 0.7530404748005448,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8884,
+          "drafted": 9162,
+          "acceptance": 0.9696572800698537
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11259,
+          "drafted": 12184,
+          "acceptance": 0.924080761654629
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24535,
+          "drafted": 29088,
+          "acceptance": 0.8434749724972497
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44084,
+          "drafted": 56736,
+          "acceptance": 0.7770022560631697
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 87274,
+          "drafted": 121128,
+          "acceptance": 0.7205105343108117
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 139732,
+          "drafted": 199368,
+          "acceptance": 0.7008747642550459
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 174697,
+          "drafted": 238728,
+          "acceptance": 0.731782614523642
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 335308,
+          "drafted": 430720,
+          "acceptance": 0.7784825408618128
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "mean_len": 4868.3046875,
+      "acceptance": 0.7738853043907138,
+      "full": 0.7618927491679085,
+      "tail": 0.8075701981807796,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8865,
+          "drafted": 9162,
+          "acceptance": 0.9675834970530451
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11278,
+          "drafted": 12088,
+          "acceptance": 0.9329913964262078
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24651,
+          "drafted": 28672,
+          "acceptance": 0.8597586495535714
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44229,
+          "drafted": 55808,
+          "acceptance": 0.7925207855504587
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 87404,
+          "drafted": 116904,
+          "acceptance": 0.7476561965373297
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 127978,
+          "drafted": 175368,
+          "acceptance": 0.7297682587473199
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 111534,
+          "drafted": 146168,
+          "acceptance": 0.7630534727163264
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 119219,
+          "drafted": 147264,
+          "acceptance": 0.8095597023033464
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "mean_len": 5370.234375,
+      "acceptance": 0.7437403486247343,
+      "full": 0.7334233836575256,
+      "tail": 0.77668616728136,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8905,
+          "drafted": 9266,
+          "acceptance": 0.9610403626160156
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11241,
+          "drafted": 12184,
+          "acceptance": 0.9226034143138543
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24555,
+          "drafted": 29088,
+          "acceptance": 0.8441625412541254
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43988,
+          "drafted": 57344,
+          "acceptance": 0.76708984375
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 84246,
+          "drafted": 117080,
+          "acceptance": 0.719559275708917
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 139782,
+          "drafted": 202304,
+          "acceptance": 0.6909502530844669
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 142425,
+          "drafted": 192672,
+          "acceptance": 0.7392096412556054
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 132079,
+          "drafted": 169672,
+          "acceptance": 0.7784372200480928
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "mean_len": 4476.5,
+      "acceptance": 0.733065647424122,
+      "full": 0.7321900292859133,
+      "tail": 0.7399353745100117,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8912,
+          "drafted": 9187,
+          "acceptance": 0.970066398171329
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11253,
+          "drafted": 11984,
+          "acceptance": 0.9390020026702269
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24575,
+          "drafted": 28568,
+          "acceptance": 0.8602282273872864
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44159,
+          "drafted": 56832,
+          "acceptance": 0.7770094313063063
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 82721,
+          "drafted": 111728,
+          "acceptance": 0.7403784190176143
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 116823,
+          "drafted": 170832,
+          "acceptance": 0.6838472885642034
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 149166,
+          "drafted": 208736,
+          "acceptance": 0.7146155909857428
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 52040,
+          "drafted": 70080,
+          "acceptance": 0.742579908675799
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "mean_len": 5666.2578125,
+      "acceptance": 0.7507919835808282,
+      "full": 0.7439366398338094,
+      "tail": 0.7859606275902901,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8860,
+          "drafted": 9084,
+          "acceptance": 0.9753412593571114
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11262,
+          "drafted": 12184,
+          "acceptance": 0.9243269862114248
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24514,
+          "drafted": 29392,
+          "acceptance": 0.8340364725095264
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44178,
+          "drafted": 56728,
+          "acceptance": 0.7787688619376675
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86916,
+          "drafted": 118408,
+          "acceptance": 0.7340382406594149
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 145723,
+          "drafted": 204512,
+          "acceptance": 0.7125400954467219
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 154988,
+          "drafted": 211848,
+          "acceptance": 0.7316000151051697
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 142977,
+          "drafted": 182728,
+          "acceptance": 0.7824580797688367
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "mean_len": 4599.765625,
+      "acceptance": 0.7407934967954372,
+      "full": 0.736669330090085,
+      "tail": 0.7611526110025133,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8909,
+          "drafted": 9264,
+          "acceptance": 0.9616796200345423
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11186,
+          "drafted": 12184,
+          "acceptance": 0.9180892974392646
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24571,
+          "drafted": 29280,
+          "acceptance": 0.8391734972677596
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44029,
+          "drafted": 57144,
+          "acceptance": 0.7704920901581969
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 84413,
+          "drafted": 116632,
+          "acceptance": 0.7237550586459977
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 125651,
+          "drafted": 177808,
+          "acceptance": 0.7066667416539189
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 127316,
+          "drafted": 175584,
+          "acceptance": 0.7251002369236377
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 76544,
+          "drafted": 100424,
+          "acceptance": 0.7622082370748028
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "mean_len": 5456.9140625,
+      "acceptance": 0.7229223759809502,
+      "full": 0.7129036934781855,
+      "tail": 0.7564952895948629,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8854,
+          "drafted": 9162,
+          "acceptance": 0.9663828858327876
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11315,
+          "drafted": 12392,
+          "acceptance": 0.9130890897353131
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24433,
+          "drafted": 29696,
+          "acceptance": 0.8227707435344828
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43990,
+          "drafted": 57656,
+          "acceptance": 0.7629734979880671
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86299,
+          "drafted": 122904,
+          "acceptance": 0.7021659181149515
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 123919,
+          "drafted": 182800,
+          "acceptance": 0.6778938730853392
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 123255,
+          "drafted": 178384,
+          "acceptance": 0.6909532245044399
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 167964,
+          "drafted": 223376,
+          "acceptance": 0.7519339588854667
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "mean_len": 6740.5234375,
+      "acceptance": 0.7532380961104174,
+      "full": 0.744702847358864,
+      "tail": 0.7996358205826871,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8832,
+          "drafted": 9199,
+          "acceptance": 0.9601043591694749
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11254,
+          "drafted": 12400,
+          "acceptance": 0.9075806451612903
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24601,
+          "drafted": 29184,
+          "acceptance": 0.8429618969298246
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44025,
+          "drafted": 56720,
+          "acceptance": 0.7761812411847673
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 87083,
+          "drafted": 119816,
+          "acceptance": 0.7268061026907926
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 143869,
+          "drafted": 200976,
+          "acceptance": 0.7158516439773903
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 198080,
+          "drafted": 271800,
+          "acceptance": 0.7287711552612215
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 218120,
+          "drafted": 277264,
+          "acceptance": 0.7866870563794794
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "mean_len": 6220.265625,
+      "acceptance": 0.7346804610704625,
+      "full": 0.7312431399800123,
+      "tail": 0.7597082171207895,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8842,
+          "drafted": 9134,
+          "acceptance": 0.9680315305452156
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11293,
+          "drafted": 12392,
+          "acceptance": 0.9113137508069722
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24502,
+          "drafted": 29288,
+          "acceptance": 0.8365883638350178
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44045,
+          "drafted": 57448,
+          "acceptance": 0.7666933574711043
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86788,
+          "drafted": 121552,
+          "acceptance": 0.7139989469527445
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 148058,
+          "drafted": 211792,
+          "acceptance": 0.6990726750774344
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 195611,
+          "drafted": 270696,
+          "acceptance": 0.7226224251558945
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 161206,
+          "drafted": 213800,
+          "acceptance": 0.7540037418147801
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "mean_len": 7143.15625,
+      "acceptance": 0.7238113004763986,
+      "full": 0.7205083249674087,
+      "tail": 0.7414415792198015,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8866,
+          "drafted": 9187,
+          "acceptance": 0.9650593229563513
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11307,
+          "drafted": 12288,
+          "acceptance": 0.920166015625
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24478,
+          "drafted": 29176,
+          "acceptance": 0.8389772415684124
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43996,
+          "drafted": 58072,
+          "acceptance": 0.7576112412177985
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86227,
+          "drafted": 122424,
+          "acceptance": 0.7043308501600993
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 156165,
+          "drafted": 224856,
+          "acceptance": 0.694511153805102
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 169977,
+          "drafted": 240688,
+          "acceptance": 0.7062130226683507
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 272235,
+          "drafted": 371440,
+          "acceptance": 0.732917833297437
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "mean_len": 7777.3515625,
+      "acceptance": 0.7232200284021935,
+      "full": 0.721788024855239,
+      "tail": 0.7637198164039114,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8868,
+          "drafted": 9181,
+          "acceptance": 0.9659078531750354
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11243,
+          "drafted": 12504,
+          "acceptance": 0.8991522712731925
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24436,
+          "drafted": 29904,
+          "acceptance": 0.8171482075976458
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43905,
+          "drafted": 58464,
+          "acceptance": 0.7509749589490968
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 83095,
+          "drafted": 116744,
+          "acceptance": 0.7117710546152265
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 128021,
+          "drafted": 188176,
+          "acceptance": 0.6803258651475215
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 182236,
+          "drafted": 259944,
+          "acceptance": 0.701058689563906
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 359271,
+          "drafted": 488440,
+          "acceptance": 0.7355478666775858
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "mean_len": 6530.75,
+      "acceptance": 0.7194666936013333,
+      "full": 0.7172894271062199,
+      "tail": 0.7295829911488274,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8891,
+          "drafted": 9162,
+          "acceptance": 0.9704213053918358
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11244,
+          "drafted": 12088,
+          "acceptance": 0.9301786896095301
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24519,
+          "drafted": 29392,
+          "acceptance": 0.8342065868263473
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44012,
+          "drafted": 57344,
+          "acceptance": 0.7675083705357143
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86249,
+          "drafted": 121816,
+          "acceptance": 0.7080268601825704
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 142557,
+          "drafted": 207688,
+          "acceptance": 0.6863997919956858
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 193930,
+          "drafted": 276776,
+          "acceptance": 0.7006749140098852
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 194967,
+          "drafted": 267384,
+          "acceptance": 0.7291647966968854
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "mean_len": 6823.828125,
+      "acceptance": 0.7541483138559569,
+      "full": 0.7488696095374646,
+      "tail": 0.7771675801648612,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8830,
+          "drafted": 9133,
+          "acceptance": 0.9668236067009744
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11318,
+          "drafted": 12392,
+          "acceptance": 0.9133311814073596
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24478,
+          "drafted": 29176,
+          "acceptance": 0.8389772415684124
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44098,
+          "drafted": 56944,
+          "acceptance": 0.7744099466142175
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86679,
+          "drafted": 118232,
+          "acceptance": 0.7331263955612694
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 149823,
+          "drafted": 207960,
+          "acceptance": 0.7204414310444316
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 192973,
+          "drafted": 259592,
+          "acceptance": 0.7433703658048014
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 225523,
+          "drafted": 292728,
+          "acceptance": 0.7704182722527397
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "mean_len": 6076.203125,
+      "acceptance": 0.734765943619568,
+      "full": 0.7341138231997395,
+      "tail": 0.7369142998177399,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8840,
+          "drafted": 9134,
+          "acceptance": 0.9678125684256623
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11276,
+          "drafted": 12184,
+          "acceptance": 0.9254760341431385
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24490,
+          "drafted": 29384,
+          "acceptance": 0.8334467737544242
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44103,
+          "drafted": 57144,
+          "acceptance": 0.7717870642587148
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86951,
+          "drafted": 120744,
+          "acceptance": 0.720126880010601
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 134965,
+          "drafted": 188184,
+          "acceptance": 0.7171969986821409
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 133893,
+          "drafted": 187496,
+          "acceptance": 0.714111234373
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 215121,
+          "drafted": 292960,
+          "acceptance": 0.7343016111414528
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "mean_len": 6376.5078125,
+      "acceptance": 0.7285580302109875,
+      "full": 0.7189243181138867,
+      "tail": 0.7752789059059549,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8902,
+          "drafted": 9239,
+          "acceptance": 0.9635241909297543
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11266,
+          "drafted": 12288,
+          "acceptance": 0.9168294270833334
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24468,
+          "drafted": 29208,
+          "acceptance": 0.8377156943303204
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43948,
+          "drafted": 57832,
+          "acceptance": 0.7599253008714898
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 84019,
+          "drafted": 118456,
+          "acceptance": 0.7092844600526778
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 125872,
+          "drafted": 184920,
+          "acceptance": 0.6806835388276011
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 169798,
+          "drafted": 242048,
+          "acceptance": 0.7015054865150714
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 226251,
+          "drafted": 299528,
+          "acceptance": 0.7553584305974733
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "mean_len": 6064.1015625,
+      "acceptance": 0.7281299380023164,
+      "full": 0.7194400136029084,
+      "tail": 0.7662292327353624,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8880,
+          "drafted": 9130,
+          "acceptance": 0.9726177437020811
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11307,
+          "drafted": 12192,
+          "acceptance": 0.9274114173228346
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24485,
+          "drafted": 29592,
+          "acceptance": 0.8274195728575291
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43902,
+          "drafted": 57864,
+          "acceptance": 0.7587100788054749
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 87101,
+          "drafted": 121920,
+          "acceptance": 0.7144110892388451
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 153613,
+          "drafted": 224592,
+          "acceptance": 0.6839647004345658
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 180253,
+          "drafted": 253872,
+          "acceptance": 0.7100152832923678
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 149987,
+          "drafted": 196736,
+          "acceptance": 0.762376992517892
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "mean_len": 6736.0078125,
+      "acceptance": 0.7255373223677787,
+      "full": 0.7194414525403967,
+      "tail": 0.7535603886067564,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8875,
+          "drafted": 9243,
+          "acceptance": 0.9601860867683653
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11284,
+          "drafted": 12184,
+          "acceptance": 0.9261326329612607
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24537,
+          "drafted": 29080,
+          "acceptance": 0.8437757909215956
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44050,
+          "drafted": 57240,
+          "acceptance": 0.7695667365478687
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86482,
+          "drafted": 122240,
+          "acceptance": 0.7074770942408377
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 140161,
+          "drafted": 204760,
+          "acceptance": 0.6845135768704825
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 176727,
+          "drafted": 249912,
+          "acceptance": 0.7071569192355709
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 237375,
+          "drafted": 321416,
+          "acceptance": 0.7385288846852677
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "mean_len": 6818.2421875,
+      "acceptance": 0.7323995674596899,
+      "full": 0.7239381059599316,
+      "tail": 0.7708496689318697,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8839,
+          "drafted": 9163,
+          "acceptance": 0.9646404016151915
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11254,
+          "drafted": 12288,
+          "acceptance": 0.9158528645833334
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24434,
+          "drafted": 29696,
+          "acceptance": 0.8228044181034483
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43807,
+          "drafted": 59624,
+          "acceptance": 0.7347209177512412
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 85003,
+          "drafted": 121640,
+          "acceptance": 0.6988079579085827
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 148269,
+          "drafted": 219488,
+          "acceptance": 0.675522124216358
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 172029,
+          "drafted": 236064,
+          "acceptance": 0.7287388165921106
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 244298,
+          "drafted": 319792,
+          "acceptance": 0.7639278030719968
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "mean_len": 4968.9765625,
+      "acceptance": 0.7311823616011713,
+      "full": 0.7267522508618541,
+      "tail": 0.7427865882169576,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8886,
+          "drafted": 9058,
+          "acceptance": 0.9810112607639656
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11313,
+          "drafted": 12096,
+          "acceptance": 0.9352678571428571
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24480,
+          "drafted": 28968,
+          "acceptance": 0.8450704225352113
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44117,
+          "drafted": 57240,
+          "acceptance": 0.7707372466806429
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86883,
+          "drafted": 123808,
+          "acceptance": 0.70175594468855
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 127045,
+          "drafted": 182088,
+          "acceptance": 0.697712095250648
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 106915,
+          "drafted": 150608,
+          "acceptance": 0.7098892489110804
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 131542,
+          "drafted": 176504,
+          "acceptance": 0.7452635634319902
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "mean_len": 5564.375,
+      "acceptance": 0.7088112290821241,
+      "full": 0.7103851593069987,
+      "tail": 0.7026931173347978,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8872,
+          "drafted": 9185,
+          "acceptance": 0.9659227000544366
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11302,
+          "drafted": 12288,
+          "acceptance": 0.9197591145833334
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24470,
+          "drafted": 29184,
+          "acceptance": 0.8384731359649122
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43960,
+          "drafted": 57856,
+          "acceptance": 0.7598174778761062
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 85131,
+          "drafted": 121728,
+          "acceptance": 0.6993542981072555
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 133178,
+          "drafted": 193408,
+          "acceptance": 0.6885857875579087
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 137994,
+          "drafted": 201216,
+          "acceptance": 0.6858003339694656
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 156338,
+          "drafted": 223392,
+          "acceptance": 0.6998370577281192
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "mean_len": 6387.9453125,
+      "acceptance": 0.7220474651127382,
+      "full": 0.7224288045880467,
+      "tail": 0.7199534746127366,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8883,
+          "drafted": 9275,
+          "acceptance": 0.9577358490566038
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11230,
+          "drafted": 12496,
+          "acceptance": 0.8986875800256082
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24468,
+          "drafted": 29592,
+          "acceptance": 0.8268450932684509
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44011,
+          "drafted": 57552,
+          "acceptance": 0.764717125382263
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 87137,
+          "drafted": 121536,
+          "acceptance": 0.7169645208004213
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 154324,
+          "drafted": 223064,
+          "acceptance": 0.6918373202309651
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 182580,
+          "drafted": 255536,
+          "acceptance": 0.7144981529021351
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 181712,
+          "drafted": 252584,
+          "acceptance": 0.7194121559560384
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "mean_len": 5791.984375,
+      "acceptance": 0.739179536308298,
+      "full": 0.7340249734127604,
+      "tail": 0.7578400964934953,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8850,
+          "drafted": 9083,
+          "acceptance": 0.9743476824837609
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11366,
+          "drafted": 12184,
+          "acceptance": 0.9328627708470125
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24396,
+          "drafted": 29384,
+          "acceptance": 0.8302477538796624
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43953,
+          "drafted": 58072,
+          "acceptance": 0.7568707810993249
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86587,
+          "drafted": 122552,
+          "acceptance": 0.7065327371238331
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 135774,
+          "drafted": 192480,
+          "acceptance": 0.7053927680798004
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 148143,
+          "drafted": 201840,
+          "acceptance": 0.7339625445897741
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 172659,
+          "drafted": 229072,
+          "acceptance": 0.7537324509324579
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "mean_len": 5585.6796875,
+      "acceptance": 0.7547072326417337,
+      "full": 0.7486944404296688,
+      "tail": 0.8101791285096105,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8877,
+          "drafted": 9058,
+          "acceptance": 0.9800176639434753
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11261,
+          "drafted": 11992,
+          "acceptance": 0.9390426951300868
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24670,
+          "drafted": 28568,
+          "acceptance": 0.8635536264351722
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 44159,
+          "drafted": 56008,
+          "acceptance": 0.7884409370089988
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86874,
+          "drafted": 118128,
+          "acceptance": 0.7354225924420967
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 146186,
+          "drafted": 204176,
+          "acceptance": 0.7159803306950866
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 166583,
+          "drafted": 227464,
+          "acceptance": 0.7323488552034607
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 123936,
+          "drafted": 156480,
+          "acceptance": 0.7920245398773006
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "mean_len": 5643.34375,
+      "acceptance": 0.732931083202139,
+      "full": 0.7208979653127112,
+      "tail": 0.7783815055129543,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8833,
+          "drafted": 9342,
+          "acceptance": 0.9455148790408906
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11288,
+          "drafted": 12392,
+          "acceptance": 0.9109102646868947
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24446,
+          "drafted": 29696,
+          "acceptance": 0.8232085129310345
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43917,
+          "drafted": 58264,
+          "acceptance": 0.7537587532610188
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86236,
+          "drafted": 122144,
+          "acceptance": 0.7060191249672517
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 131442,
+          "drafted": 188928,
+          "acceptance": 0.6957253556910569
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 153163,
+          "drafted": 217432,
+          "acceptance": 0.7044179329629493
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 157504,
+          "drafted": 203448,
+          "acceptance": 0.7741732531162754
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "mean_len": 8725.5390625,
+      "acceptance": 0.7141626245773554,
+      "full": 0.7112276358477346,
+      "tail": 0.7710784313725491,
+      "by_position": [
+        {
+          "from": 0,
+          "to": 80,
+          "accepted": 8848,
+          "drafted": 9137,
+          "acceptance": 0.968370362263325
+        },
+        {
+          "from": 80,
+          "to": 180,
+          "accepted": 11286,
+          "drafted": 12184,
+          "acceptance": 0.9262967826657912
+        },
+        {
+          "from": 180,
+          "to": 400,
+          "accepted": 24501,
+          "drafted": 29696,
+          "acceptance": 0.8250606142241379
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "accepted": 43726,
+          "drafted": 59496,
+          "acceptance": 0.7349401640446417
+        },
+        {
+          "from": 800,
+          "to": 1600,
+          "accepted": 86561,
+          "drafted": 125752,
+          "acceptance": 0.6883469050194033
+        },
+        {
+          "from": 1600,
+          "to": 3200,
+          "accepted": 154512,
+          "drafted": 231800,
+          "acceptance": 0.6665746333045729
+        },
+        {
+          "from": 3200,
+          "to": 6400,
+          "accepted": 240370,
+          "drafted": 350320,
+          "acceptance": 0.6861440968257593
+        },
+        {
+          "from": 6400,
+          "to": 16384,
+          "accepted": 375854,
+          "drafted": 506168,
+          "acceptance": 0.7425479287509286
+        }
+      ]
+    }
+  ]
+}

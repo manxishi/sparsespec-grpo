@@ -1,0 +1,536 @@
+[
+  {
+    "run": "rq2-sparsespec-t065-seed0",
+    "label": "step000",
+    "checkpoint": 0,
+    "temperature": 0.65,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.0,
+    "phase_total": 128,
+    "iterations": 131201,
+    "phases": {
+      "full": {
+        "accepted": 7476306,
+        "drafted": 10335155,
+        "acceptance": 0.7233859579270945,
+        "seconds": 1035.6350002288818
+      },
+      "tail": {
+        "accepted": 124774,
+        "drafted": 156368,
+        "acceptance": 0.7979509874143047,
+        "seconds": 64.37802195549011
+      },
+      "all": {
+        "accepted": 7601080,
+        "drafted": 10491523,
+        "acceptance": 0.7244972917659334,
+        "seconds": 1100.013022184372
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6716548138787675,
+      "max": 0.8015166798760718,
+      "mean": 0.7316723598211007,
+      "se": 0.007200966752011831
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8918,
+        "drafted": 9162,
+        "acceptance": 0.9733682602051954
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11255,
+        "drafted": 11992,
+        "acceptance": 0.938542361574383
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24597,
+        "drafted": 28360,
+        "acceptance": 0.8673131170662906
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44220,
+        "drafted": 56008,
+        "acceptance": 0.7895300671332667
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 80007,
+        "drafted": 108220,
+        "acceptance": 0.7392995749399371
+      }
+    ]
+  },
+  {
+    "run": "rq2-sparsespec-t065-seed0",
+    "label": "step050",
+    "checkpoint": 50,
+    "temperature": 0.65,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.0010094051726484143,
+    "phase_total": 128,
+    "iterations": 130707,
+    "phases": {
+      "full": {
+        "accepted": 7461779,
+        "drafted": 10322519,
+        "acceptance": 0.7228641574793905,
+        "seconds": 1026.5671620368958
+      },
+      "tail": {
+        "accepted": 138120,
+        "drafted": 174920,
+        "acceptance": 0.7896181111365196,
+        "seconds": 66.61416244506836
+      },
+      "all": {
+        "accepted": 7599899,
+        "drafted": 10497439,
+        "acceptance": 0.7239764860743654,
+        "seconds": 1093.181324481964
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6662407022391568,
+      "max": 0.797621310021538,
+      "mean": 0.730886408332881,
+      "se": 0.0074875235398165485
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8909,
+        "drafted": 9162,
+        "acceptance": 0.9723859419340756
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11272,
+        "drafted": 12088,
+        "acceptance": 0.9324950363997353
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24589,
+        "drafted": 28576,
+        "acceptance": 0.8604773236282195
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44264,
+        "drafted": 55800,
+        "acceptance": 0.7932616487455197
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 82755,
+        "drafted": 112022,
+        "acceptance": 0.7387388191605221
+      }
+    ]
+  },
+  {
+    "run": "rq2-sparsespec-t065-seed0",
+    "label": "step100",
+    "checkpoint": 100,
+    "temperature": 0.65,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.001751573984181909,
+    "phase_total": 128,
+    "iterations": 124477,
+    "phases": {
+      "full": {
+        "accepted": 7233676,
+        "drafted": 9961040,
+        "acceptance": 0.7261968629781629,
+        "seconds": 971.8609421253204
+      },
+      "tail": {
+        "accepted": 140422,
+        "drafted": 178488,
+        "acceptance": 0.7867307606113576,
+        "seconds": 63.301788568496704
+      },
+      "all": {
+        "accepted": 7374098,
+        "drafted": 10139528,
+        "acceptance": 0.727262452453408,
+        "seconds": 1035.1627306938171
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6712556682357483,
+      "max": 0.7936368673808645,
+      "mean": 0.7339079651120828,
+      "se": 0.006634572589753524
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8925,
+        "drafted": 9162,
+        "acceptance": 0.9741322855271775
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11235,
+        "drafted": 12088,
+        "acceptance": 0.9294341495698213
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24648,
+        "drafted": 28368,
+        "acceptance": 0.8688663282571912
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44243,
+        "drafted": 55800,
+        "acceptance": 0.7928853046594982
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 70157,
+        "drafted": 93693,
+        "acceptance": 0.748796601667147
+      }
+    ]
+  },
+  {
+    "run": "rq4-sparsespec-seed0",
+    "label": "step000",
+    "checkpoint": 0,
+    "temperature": 1.0,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.0,
+    "phase_total": 128,
+    "iterations": 128463,
+    "phases": {
+      "full": {
+        "accepted": 7402922,
+        "drafted": 10223856,
+        "acceptance": 0.7240831639256265,
+        "seconds": 1011.7821996212006
+      },
+      "tail": {
+        "accepted": 149688,
+        "drafted": 190552,
+        "acceptance": 0.7855493513581594,
+        "seconds": 70.73248481750488
+      },
+      "all": {
+        "accepted": 7552610,
+        "drafted": 10414408,
+        "acceptance": 0.7252078082594805,
+        "seconds": 1082.5146844387054
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6710679765175624,
+      "max": 0.8046613572480257,
+      "mean": 0.732553367352715,
+      "se": 0.007217630112357694
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8892,
+        "drafted": 9058,
+        "acceptance": 0.9816736586442923
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11270,
+        "drafted": 12096,
+        "acceptance": 0.9317129629629629
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24650,
+        "drafted": 28672,
+        "acceptance": 0.8597237723214286
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44241,
+        "drafted": 55592,
+        "acceptance": 0.7958159447402504
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 82290,
+        "drafted": 111404,
+        "acceptance": 0.7386628846360992
+      }
+    ]
+  },
+  {
+    "run": "rq4-sparsespec-seed0",
+    "label": "step050",
+    "checkpoint": 50,
+    "temperature": 1.0,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.0010094051726484143,
+    "phase_total": 128,
+    "iterations": 126227,
+    "phases": {
+      "full": {
+        "accepted": 7441948,
+        "drafted": 10291398,
+        "acceptance": 0.7231231364290838,
+        "seconds": 1000.9822082519531
+      },
+      "tail": {
+        "accepted": 142624,
+        "drafted": 179320,
+        "acceptance": 0.7953602498327014,
+        "seconds": 65.55511498451233
+      },
+      "all": {
+        "accepted": 7584572,
+        "drafted": 10470718,
+        "acceptance": 0.724360258771175,
+        "seconds": 1066.5373232364655
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6767206690768621,
+      "max": 0.7951859208127117,
+      "mean": 0.7316961917473879,
+      "se": 0.007033861034876751
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8931,
+        "drafted": 9162,
+        "acceptance": 0.9747871643745907
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11283,
+        "drafted": 11992,
+        "acceptance": 0.9408772515010007
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24534,
+        "drafted": 28672,
+        "acceptance": 0.8556780133928571
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44184,
+        "drafted": 56008,
+        "acceptance": 0.7888873018140266
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 85248,
+        "drafted": 116201,
+        "acceptance": 0.7336253560640614
+      }
+    ]
+  },
+  {
+    "run": "rq4-sparsespec-seed0",
+    "label": "step100",
+    "checkpoint": 100,
+    "temperature": 1.0,
+    "settings": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 524288,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "cuda_graphs": true,
+      "async_cpu": true,
+      "prefix_caching": false,
+      "reserve": "none",
+      "admission_policy": "bounded-lifo-v2"
+    },
+    "policy_drift_kl_per_token": 0.001751573984181909,
+    "phase_total": 128,
+    "iterations": 124895,
+    "phases": {
+      "full": {
+        "accepted": 7238892,
+        "drafted": 9987380,
+        "acceptance": 0.7248039025249865,
+        "seconds": 978.4613871574402
+      },
+      "tail": {
+        "accepted": 156710,
+        "drafted": 198032,
+        "acceptance": 0.7913367536559748,
+        "seconds": 69.11919736862183
+      },
+      "all": {
+        "accepted": 7395602,
+        "drafted": 10185412,
+        "acceptance": 0.7260974813782692,
+        "seconds": 1047.580584526062
+      }
+    },
+    "blocks": {
+      "blocks": 20,
+      "min": 0.6647024425351986,
+      "max": 0.80705931228429,
+      "mean": 0.7334314656767871,
+      "se": 0.0072938637487348
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8856,
+        "drafted": 9058,
+        "acceptance": 0.9776992713623316
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11323,
+        "drafted": 12192,
+        "acceptance": 0.9287237532808399
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24602,
+        "drafted": 28472,
+        "acceptance": 0.8640769879179545
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44197,
+        "drafted": 55800,
+        "acceptance": 0.7920609318996416
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 77925,
+        "drafted": 105257,
+        "acceptance": 0.7403308093523471
+      }
+    ]
+  }
+]

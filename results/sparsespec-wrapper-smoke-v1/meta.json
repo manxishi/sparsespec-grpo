@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "kind": "wrapper-validation",
+  "git_sha": "fdaff5f99da9f94d25f5bf642f921baf90d6d829",
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "engine_kwargs": {
+    "max_num_seqs": 4,
+    "kv_capacity": 8192,
+    "draft_length": 8
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "temperature": 1.0,
+  "max_tokens": 256,
+  "seed": 0,
+  "started": 1795995176.9202654,
+  "error": "Traceback (most recent call last):\n  File \"/root/ssgrpo/engine/sparsespec_validation.py\", line 75, in validate_wrapper\n    ids = prompts[0] + tok.encode(items[0][\"solution\"], add_special_tokens=False)[:256]\n                                  ~~~~~~~~^^^^^^^^^^^^\nKeyError: 'solution'\n",
+  "finished": 1795995206.2232153
+}

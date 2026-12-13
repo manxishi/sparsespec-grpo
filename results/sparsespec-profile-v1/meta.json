@@ -1,0 +1,1017 @@
+{
+  "status": "profiled",
+  "kind": "bounded-runtime-profile",
+  "git_sha": "b334c15ed7ac97b9c84fb472dbdd30a80150b10e",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "started": 1796013569.0101702,
+  "gpu_requested": "H100!",
+  "command": "modal run --detach modal_app/sparsespec.py::profile --run sparsespec-profile-v1",
+  "limits": {
+    "max_steps": 20000,
+    "max_wall_s": 600
+  },
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "seed": 0,
+  "sampling": {
+    "n": 8,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_tokens": 16384
+  },
+  "interpretation": "Partial batch is deliberately interrupted; no quality or study-speed claim.",
+  "saved_sparsespec_intervals": {
+    "iterations": 75932,
+    "logged_wall_s": 1664.6877074241638,
+    "mean_iteration_ms": 21.923401298848493,
+    "p50_iteration_ms": 15.837669372558594,
+    "p99_iteration_ms": 18.970727920532227,
+    "top10_interval_wall_s": 352.07630372047424,
+    "top10_intervals": [
+      {
+        "wall_s": 45.13737630844116,
+        "i": 21105,
+        "unfinished": 108,
+        "emitted": 9
+      },
+      {
+        "wall_s": 43.37768888473511,
+        "i": 21106,
+        "unfinished": 108,
+        "emitted": 12
+      },
+      {
+        "wall_s": 39.593013763427734,
+        "i": 21124,
+        "unfinished": 107,
+        "emitted": 18
+      },
+      {
+        "wall_s": 38.177953004837036,
+        "i": 20598,
+        "unfinished": 109,
+        "emitted": 0
+      },
+      {
+        "wall_s": 38.08409357070923,
+        "i": 21125,
+        "unfinished": 107,
+        "emitted": 18
+      },
+      {
+        "wall_s": 35.28494453430176,
+        "i": 21206,
+        "unfinished": 106,
+        "emitted": 18
+      },
+      {
+        "wall_s": 32.120848655700684,
+        "i": 21207,
+        "unfinished": 106,
+        "emitted": 27
+      },
+      {
+        "wall_s": 28.929835557937622,
+        "i": 21208,
+        "unfinished": 106,
+        "emitted": 34
+      },
+      {
+        "wall_s": 27.06917691230774,
+        "i": 21230,
+        "unfinished": 105,
+        "emitted": 9
+      },
+      {
+        "wall_s": 24.301372528076172,
+        "i": 48709,
+        "unfinished": 56,
+        "emitted": 9
+      }
+    ],
+    "output_tokens": 875743,
+    "warning": "active_seqs counts all unfinished requests, including pending and parked."
+  },
+  "saved_vllm_intervals": {
+    "iterations": 16386,
+    "logged_wall_s": 210.83861374855042,
+    "mean_iteration_ms": 12.866997055324692,
+    "p50_iteration_ms": 13.313531875610352,
+    "p99_iteration_ms": 16.980409622192383,
+    "top10_interval_wall_s": 5.834654092788696,
+    "top10_intervals": [
+      {
+        "wall_s": 0.7707614898681641,
+        "i": 11529,
+        "unfinished": 26,
+        "emitted": 26
+      },
+      {
+        "wall_s": 0.7297043800354004,
+        "i": 7079,
+        "unfinished": 49,
+        "emitted": 49
+      },
+      {
+        "wall_s": 0.7116591930389404,
+        "i": 4860,
+        "unfinished": 70,
+        "emitted": 70
+      },
+      {
+        "wall_s": 0.7059288024902344,
+        "i": 3597,
+        "unfinished": 82,
+        "emitted": 82
+      },
+      {
+        "wall_s": 0.5880453586578369,
+        "i": 2654,
+        "unfinished": 101,
+        "emitted": 101
+      },
+      {
+        "wall_s": 0.5348598957061768,
+        "i": 2003,
+        "unfinished": 117,
+        "emitted": 117
+      },
+      {
+        "wall_s": 0.4955768585205078,
+        "i": 348,
+        "unfinished": 128,
+        "emitted": 128
+      },
+      {
+        "wall_s": 0.48694467544555664,
+        "i": 1559,
+        "unfinished": 127,
+        "emitted": 127
+      },
+      {
+        "wall_s": 0.4188408851623535,
+        "i": 1196,
+        "unfinished": 128,
+        "emitted": 128
+      },
+      {
+        "wall_s": 0.3923325538635254,
+        "i": 845,
+        "unfinished": 128,
+        "emitted": 128
+      }
+    ],
+    "output_tokens": 885779,
+    "warning": "active_seqs counts all unfinished requests, including pending and parked."
+  },
+  "prompts_sha": "28301ff68204e563",
+  "env": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "b334c15ed7ac97b9c84fb472dbdd30a80150b10e",
+    "modal_gpu_pin": "H100!"
+  },
+  "profile": {
+    "expected_bound_reached": true,
+    "complete_sample_batch": false,
+    "partial_batch_not_valid_samples": true,
+    "wall_s": 615.274780542,
+    "iterations": 19571,
+    "stages": {
+      "admission_inclusive": {
+        "calls": 19571,
+        "wall_s": 257.24012461500627,
+        "max_s": 42.50920012400002
+      },
+      "prepare_inputs": {
+        "calls": 19571,
+        "wall_s": 15.504845519995555,
+        "max_s": 0.1308317840000015
+      },
+      "register_attention_metadata": {
+        "calls": 19571,
+        "wall_s": 15.924121459000695,
+        "max_s": 0.4266793779999958
+      },
+      "model_submit": {
+        "calls": 19571,
+        "wall_s": 286.4425120319978,
+        "max_s": 0.3560994219999998
+      },
+      "sample_submit": {
+        "calls": 19571,
+        "wall_s": 3.449910732999605,
+        "max_s": 0.008916540999997835
+      },
+      "update_requests_and_wait": {
+        "calls": 19571,
+        "wall_s": 26.273795051001372,
+        "max_s": 0.01799340100000535
+      },
+      "rejection_in_update": {
+        "calls": 19334,
+        "wall_s": 5.663923208997424,
+        "max_s": 0.012098356999999282
+      },
+      "offload_in_admission": {
+        "calls": 59,
+        "wall_s": 0.15653047900002548,
+        "max_s": 0.025429158000008556
+      },
+      "free_host_page_in_restore": {
+        "calls": 46816,
+        "wall_s": 255.78266249600478,
+        "max_s": 0.008308871999986422
+      },
+      "restore_in_admission": {
+        "calls": 9,
+        "wall_s": 256.012803116,
+        "max_s": 42.509107546999985
+      }
+    },
+    "cpu_windows": [
+      {
+        "kind": "early",
+        "first_i": 256,
+        "last_i": 320,
+        "functions": [
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py",
+            "line": 1769,
+            "function": "_wrapped_call_impl",
+            "primitive_calls": 192,
+            "calls": 16512,
+            "self_s": 0.019331204,
+            "cumulative_s": 1.184475479
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py",
+            "line": 1777,
+            "function": "_call_impl",
+            "primitive_calls": 192,
+            "calls": 16512,
+            "self_s": 0.02915645,
+            "cumulative_s": 1.183913668
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 236,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00023983400000000002,
+            "cumulative_s": 1.145630866
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 360,
+            "function": "__call__",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00030624,
+            "cumulative_s": 1.1453763810000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 353,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 9.612700000000001e-05,
+            "cumulative_s": 1.14218306
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 308,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.0031459920000000002,
+            "cumulative_s": 1.141616408
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 521,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.018028078,
+            "cumulative_s": 1.123121355
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 624,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.029670034,
+            "cumulative_s": 0.7841718520000001
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/utils/_device.py",
+            "line": 99,
+            "function": "__torch_function__",
+            "primitive_calls": 183360,
+            "calls": 183360,
+            "self_s": 0.165155245,
+            "cumulative_s": 0.612913067
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 251,
+            "function": "batch_attn_fwd",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.011529187000000002,
+            "cumulative_s": 0.235676783
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/_ops.py",
+            "line": 1232,
+            "function": "__call__",
+            "primitive_calls": 14528,
+            "calls": 29056,
+            "self_s": 0.011476494,
+            "cumulative_s": 0.22888997600000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/request/kv_cache_ptr/pillar.py",
+            "line": 219,
+            "function": "dispatch_attn_fwd",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.017673391,
+            "cumulative_s": 0.220344635
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 706,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.00781314,
+            "cumulative_s": 0.16807221900000002
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/linear.py",
+            "line": 124,
+            "function": "forward",
+            "primitive_calls": 7232,
+            "calls": 7232,
+            "self_s": 0.006718847,
+            "cumulative_s": 0.149589459
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 729,
+            "function": "forward_qk",
+            "primitive_calls": 3584,
+            "calls": 3584,
+            "self_s": 0.003257746,
+            "cumulative_s": 0.139972613
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method torch._C._nn.linear>",
+            "primitive_calls": 7232,
+            "calls": 14464,
+            "self_s": 0.133572135,
+            "cumulative_s": 0.137880742
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 81,
+            "function": "qk_rmsnorm",
+            "primitive_calls": 3584,
+            "calls": 3584,
+            "self_s": 0.025565307000000002,
+            "cumulative_s": 0.135187716
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 217,
+            "function": "append_batch_kv_cache",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.0019985980000000003,
+            "cumulative_s": 0.131108775
+          },
+          {
+            "file": "/opt/SparseSpec/serve/request/kv_cache_ptr/pillar.py",
+            "line": 257,
+            "function": "dispatch_append_kv_cache",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.018774486,
+            "cumulative_s": 0.128729629
+          },
+          {
+            "file": "/opt/SparseSpec/serve/attention/backend.py",
+            "line": 219,
+            "function": "run_attention",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.008749129000000001,
+            "cumulative_s": 0.122421606
+          },
+          {
+            "file": "/root/ssgrpo/engine/sparsespec_engine.py",
+            "line": 83,
+            "function": "update_requests",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.0009111760000000001,
+            "cumulative_s": 0.11475254400000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/scheduler/spec_scheduler.py",
+            "line": 302,
+            "function": "update_requests",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.008582708000000001,
+            "cumulative_s": 0.11379251200000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/attention.py",
+            "line": 182,
+            "function": "run",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.028703467000000003,
+            "cumulative_s": 0.11241812000000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 726,
+            "function": "forward",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.003702321,
+            "cumulative_s": 0.09506576100000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 43,
+            "function": "rmsnorm",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.012342553000000001,
+            "cumulative_s": 0.08992986
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/page.py",
+            "line": 466,
+            "function": "append_paged_kv_cache_graph",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.0060614910000000004,
+            "cumulative_s": 0.08846865500000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/scheduler/spec_scheduler.py",
+            "line": 134,
+            "function": "prepare_forward_inputs",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.013956054,
+            "cumulative_s": 0.07666645500000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/activation.py",
+            "line": 95,
+            "function": "silu_and_mul",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.028135176,
+            "cumulative_s": 0.073793486
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method torch.empty>",
+            "primitive_calls": 9664,
+            "calls": 19328,
+            "self_s": 0.054136189,
+            "cumulative_s": 0.06576780800000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/utils.py",
+            "line": 140,
+            "function": "_unpack_paged_kv_cache",
+            "primitive_calls": 5376,
+            "calls": 5376,
+            "self_s": 0.008072010000000001,
+            "cumulative_s": 0.06538671
+          },
+          {
+            "file": "/opt/SparseSpec/serve/attention/backend.py",
+            "line": 252,
+            "function": "rematerialize_scores",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.009406274000000001,
+            "cumulative_s": 0.064386064
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 182,
+            "function": "apply_batch_rope",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.012916429,
+            "cumulative_s": 0.063787956
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/triton/runtime/jit.py",
+            "line": 390,
+            "function": "<lambda>",
+            "primitive_calls": 576,
+            "calls": 576,
+            "self_s": 0.0018169350000000002,
+            "cumulative_s": 0.06318614
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/triton/runtime/jit.py",
+            "line": 547,
+            "function": "run",
+            "primitive_calls": 576,
+            "calls": 576,
+            "self_s": 0.011309274000000001,
+            "cumulative_s": 0.061369205
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/page.py",
+            "line": 153,
+            "function": "_append_paged_kv_cache_graph_kernel",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.0052312700000000005,
+            "cumulative_s": 0.05575956000000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 268,
+            "function": "register_input",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.000187008,
+            "cumulative_s": 0.052921847
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/overrides.py",
+            "line": 1674,
+            "function": "handle_torch_function",
+            "primitive_calls": 1920,
+            "calls": 1920,
+            "self_s": 0.008506040000000001,
+            "cumulative_s": 0.052705139000000005
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 231,
+            "function": "pre_attn_fwd",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.000419098,
+            "cumulative_s": 0.052688312
+          },
+          {
+            "file": "/opt/SparseSpec/serve/request/kv_cache_ptr/pillar.py",
+            "line": 177,
+            "function": "dispatch_attn_plan",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.001916776,
+            "cumulative_s": 0.052022234
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 123,
+            "function": "_rmsnorm",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.004145376,
+            "cumulative_s": 0.051835802
+          }
+        ]
+      },
+      {
+        "kind": "after_offload",
+        "first_i": 12965,
+        "last_i": 13029,
+        "functions": [
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py",
+            "line": 1769,
+            "function": "_wrapped_call_impl",
+            "primitive_calls": 192,
+            "calls": 16512,
+            "self_s": 0.019076784000000003,
+            "cumulative_s": 1.277942141
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py",
+            "line": 1777,
+            "function": "_call_impl",
+            "primitive_calls": 192,
+            "calls": 16512,
+            "self_s": 0.029142844,
+            "cumulative_s": 1.277402119
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 236,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.000229556,
+            "cumulative_s": 1.237131071
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 360,
+            "function": "__call__",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00029439900000000004,
+            "cumulative_s": 1.2368869450000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 353,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00010074500000000001,
+            "cumulative_s": 1.233768693
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 308,
+            "function": "forward",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.0031193310000000004,
+            "cumulative_s": 1.2332064580000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 521,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.01823261,
+            "cumulative_s": 1.214180453
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 624,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.030223813000000002,
+            "cumulative_s": 0.842114671
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/utils/_device.py",
+            "line": 99,
+            "function": "__torch_function__",
+            "primitive_calls": 183168,
+            "calls": 183168,
+            "self_s": 0.17951691,
+            "cumulative_s": 0.698788736
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/_ops.py",
+            "line": 1232,
+            "function": "__call__",
+            "primitive_calls": 14528,
+            "calls": 29056,
+            "self_s": 0.011763611,
+            "cumulative_s": 0.25545037200000004
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 251,
+            "function": "batch_attn_fwd",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.012123359,
+            "cumulative_s": 0.25270199200000004
+          },
+          {
+            "file": "/opt/SparseSpec/serve/request/kv_cache_ptr/pillar.py",
+            "line": 219,
+            "function": "dispatch_attn_fwd",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.018492626,
+            "cumulative_s": 0.236781644
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 706,
+            "function": "forward",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.008160833000000001,
+            "cumulative_s": 0.18373261100000002
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/nn/modules/linear.py",
+            "line": 124,
+            "function": "forward",
+            "primitive_calls": 7232,
+            "calls": 7232,
+            "self_s": 0.006910595,
+            "cumulative_s": 0.166282276
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method torch._C._nn.linear>",
+            "primitive_calls": 7232,
+            "calls": 14464,
+            "self_s": 0.150156817,
+            "cumulative_s": 0.1544681
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 729,
+            "function": "forward_qk",
+            "primitive_calls": 3584,
+            "calls": 3584,
+            "self_s": 0.0033816880000000003,
+            "cumulative_s": 0.153229312
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 81,
+            "function": "qk_rmsnorm",
+            "primitive_calls": 3584,
+            "calls": 3584,
+            "self_s": 0.026253056,
+            "cumulative_s": 0.14840587000000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 217,
+            "function": "append_batch_kv_cache",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.002144739,
+            "cumulative_s": 0.14133916800000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/request/kv_cache_ptr/pillar.py",
+            "line": 257,
+            "function": "dispatch_append_kv_cache",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.019489244000000003,
+            "cumulative_s": 0.13878842200000002
+          },
+          {
+            "file": "/opt/SparseSpec/serve/attention/backend.py",
+            "line": 219,
+            "function": "run_attention",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.0092382,
+            "cumulative_s": 0.130927806
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/attention.py",
+            "line": 182,
+            "function": "run",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.029267979000000003,
+            "cumulative_s": 0.12046115800000001
+          },
+          {
+            "file": "/root/ssgrpo/engine/sparsespec_engine.py",
+            "line": 83,
+            "function": "update_requests",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.000914711,
+            "cumulative_s": 0.11800018200000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/scheduler/spec_scheduler.py",
+            "line": 302,
+            "function": "update_requests",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.008436642000000001,
+            "cumulative_s": 0.11705322300000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 726,
+            "function": "forward",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.003862837,
+            "cumulative_s": 0.10555280600000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 43,
+            "function": "rmsnorm",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.012624599,
+            "cumulative_s": 0.100331214
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/page.py",
+            "line": 466,
+            "function": "append_paged_kv_cache_graph",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.006294038,
+            "cumulative_s": 0.093128262
+          },
+          {
+            "file": "/opt/SparseSpec/serve/scheduler/spec_scheduler.py",
+            "line": 134,
+            "function": "prepare_forward_inputs",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.013899357000000001,
+            "cumulative_s": 0.086317296
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/activation.py",
+            "line": 95,
+            "function": "silu_and_mul",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.028991386,
+            "cumulative_s": 0.07981640100000001
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method torch.empty>",
+            "primitive_calls": 9664,
+            "calls": 19328,
+            "self_s": 0.06558602100000001,
+            "cumulative_s": 0.07751630200000001
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 182,
+            "function": "apply_batch_rope",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.013544318000000001,
+            "cumulative_s": 0.070152614
+          },
+          {
+            "file": "/opt/SparseSpec/serve/attention/backend.py",
+            "line": 252,
+            "function": "rematerialize_scores",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.009699245,
+            "cumulative_s": 0.067594439
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/utils.py",
+            "line": 140,
+            "function": "_unpack_paged_kv_cache",
+            "primitive_calls": 5376,
+            "calls": 5376,
+            "self_s": 0.008048496,
+            "cumulative_s": 0.06600071
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/triton/runtime/jit.py",
+            "line": 390,
+            "function": "<lambda>",
+            "primitive_calls": 576,
+            "calls": 576,
+            "self_s": 0.001830009,
+            "cumulative_s": 0.065553867
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/triton/runtime/jit.py",
+            "line": 547,
+            "function": "run",
+            "primitive_calls": 576,
+            "calls": 576,
+            "self_s": 0.01148651,
+            "cumulative_s": 0.06372385800000001
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/page.py",
+            "line": 153,
+            "function": "_append_paged_kv_cache_graph_kernel",
+            "primitive_calls": 1792,
+            "calls": 1792,
+            "self_s": 0.005155018,
+            "cumulative_s": 0.059928164000000006
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 147,
+            "function": "_qk_rmsnorm",
+            "primitive_calls": 3584,
+            "calls": 3584,
+            "self_s": 0.003942468,
+            "cumulative_s": 0.057775677000000004
+          },
+          {
+            "file": "/opt/SparseSpec/3rdparty/flashinfer/flashinfer/norm.py",
+            "line": 123,
+            "function": "_rmsnorm",
+            "primitive_calls": 3648,
+            "calls": 3648,
+            "self_s": 0.00438134,
+            "cumulative_s": 0.057283060000000004
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/graph_model.py",
+            "line": 268,
+            "function": "register_input",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00020214,
+            "cumulative_s": 0.055997997
+          },
+          {
+            "file": "/opt/SparseSpec/serve/model/model.py",
+            "line": 231,
+            "function": "pre_attn_fwd",
+            "primitive_calls": 64,
+            "calls": 64,
+            "self_s": 0.00042505600000000004,
+            "cumulative_s": 0.055731845
+          },
+          {
+            "file": "/usr/local/lib/python3.12/site-packages/torch/overrides.py",
+            "line": 1674,
+            "function": "handle_torch_function",
+            "primitive_calls": 1920,
+            "calls": 1920,
+            "self_s": 0.008802836000000001,
+            "cumulative_s": 0.055467919000000004
+          }
+        ]
+      }
+    ],
+    "torch_profile_table": "-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                               aten::mm        18.43%      24.541ms        25.53%      34.008ms      18.810us      27.006ms        43.30%      27.006ms      14.937us          1808  \n                                       cudaLaunchKernel         7.30%       9.726ms         7.30%       9.726ms       4.051us       0.000us         0.00%       0.000us       0.000us          2401  \n                                    cudaLaunchKernelExC         6.46%       8.609ms         6.46%       8.609ms       3.816us       0.000us         0.00%       0.000us       0.000us          2256  \n                                       cuLaunchKernelEx         6.42%       8.544ms         6.42%       8.544ms       4.377us      49.312us         0.08%      49.312us       0.025us          1952  \n                                            aten::empty         5.97%       7.953ms         5.97%       7.953ms       3.228us       0.000us         0.00%       0.000us       0.000us          2464  \n                                           aten::select         4.62%       6.150ms         6.19%       8.250ms       1.577us       0.000us         0.00%       0.000us       0.000us          5231  \n                                              aten::add         4.15%       5.532ms         6.71%       8.942ms       9.980us       1.420ms         2.28%       1.420ms       1.585us           896  \n                                    aten::empty_strided         3.51%       4.671ms         3.59%       4.777ms       3.143us       0.000us         0.00%       0.000us       0.000us          1520  \n                                       aten::as_strided         3.27%       4.361ms         3.27%       4.361ms       0.382us       0.000us         0.00%       0.000us       0.000us         11408  \n                            cudaLaunchCooperativeKernel         3.25%       4.329ms         3.25%       4.329ms       4.831us       0.000us         0.00%       0.000us       0.000us           896  \nbatch_topk_attention_bf16_bf16_qo_heads_16_kv_heads_...         3.08%       4.107ms         3.22%       4.287ms     267.913us       1.954ms         3.13%       1.954ms     122.138us            16  \n                                            aten::slice         3.01%       4.014ms         3.81%       5.068ms       1.703us       0.000us         0.00%       0.000us       0.000us          2977  \n                                        cudaMemcpyAsync         2.92%       3.895ms         2.92%       3.895ms       4.968us       0.000us         0.00%       0.000us       0.000us           784  \n                                       norm::qk_rmsnorm         1.92%       2.557ms         5.31%       7.069ms       7.889us       2.345ms         3.76%       2.345ms       2.617us           896  \n                                           aten::linear         1.91%       2.550ms        31.87%      42.442ms      23.474us       0.000us         0.00%      27.006ms      14.937us          1808  \n                                            aten::copy_         1.81%       2.405ms         6.72%       8.945ms      11.182us       1.001ms         1.60%       1.001ms       1.252us           800  \n                                          norm::rmsnorm         1.63%       2.175ms         4.62%       6.148ms       6.742us       1.869ms         3.00%       1.869ms       2.049us           912  \n                                           aten::unbind         1.56%       2.075ms         4.10%       5.467ms       4.067us       0.000us         0.00%       0.000us       0.000us          1344  \n                                                aten::t         1.45%       1.932ms         3.14%       4.185ms       2.315us       0.000us         0.00%       0.000us       0.000us          1808  \n                      page::append_paged_kv_cache_graph         1.29%       1.723ms         2.90%       3.857ms       8.610us       1.169ms         1.87%       1.169ms       2.608us           448  \n                                           aten::matmul         1.28%       1.699ms        26.81%      35.707ms      19.750us       0.000us         0.00%      27.006ms      14.937us          1808  \n                            rope::apply_rope_persistent         1.15%       1.538ms         2.83%       3.764ms       8.402us       1.536ms         2.46%       1.536ms       3.429us           448  \nbatch_topk_attention_bf16_bf16_qo_heads_16_kv_heads_...         1.13%       1.510ms         3.15%       4.195ms       9.363us      16.591ms        26.60%      16.591ms      37.033us           448  \nbatch_attention_score_bf16_bf16_qo_heads_16_kv_heads...         1.13%       1.509ms         2.84%       3.787ms       8.454us       2.214ms         3.55%       2.214ms       4.941us           448  \n                                        aten::transpose         1.11%       1.476ms         1.69%       2.253ms       1.246us       0.000us         0.00%       0.000us       0.000us          1808  \n                                  cudaStreamSynchronize         1.10%       1.470ms         1.10%       1.470ms       6.124us       4.672us         0.01%       4.672us       0.019us           240  \ncudaOccupancyMaxActiveBlocksPerMultiprocessorWithFla...         0.97%       1.287ms         0.97%       1.287ms       0.712us       0.000us         0.00%       0.000us       0.000us          1808  \n                                   cudaFuncSetAttribute         0.91%       1.212ms         0.91%       1.212ms       0.670us       0.000us         0.00%       0.000us       0.000us          1808  \n                                 aten::split_with_sizes         0.85%       1.127ms         1.15%       1.534ms       3.424us       0.000us         0.00%       0.000us       0.000us           448  \n                                Activity Buffer Request         0.84%       1.119ms         0.84%       1.119ms       1.119ms       0.800us         0.00%       0.800us       0.800us             1  \n                             silu_and_mul::silu_and_mul         0.84%       1.115ms         2.15%       2.865ms       6.396us     871.202us         1.40%     871.202us       1.945us           448  \n                                         aten::_to_copy         0.81%       1.080ms         7.38%       9.827ms      16.599us       0.000us         0.00%     695.652us       1.175us           592  \n                                       aten::empty_like         0.68%     899.625us         2.80%       3.734ms       4.023us       0.000us         0.00%       0.000us       0.000us           928  \n                                             aten::view         0.60%     798.908us         0.60%     798.908us       0.430us       0.000us         0.00%       0.000us       0.000us          1856  \n                                               aten::to         0.51%     673.045us         7.88%      10.500ms       3.140us       0.000us         0.00%     695.652us       0.208us          3344  \n                                 cudaDeviceGetAttribute         0.44%     583.779us         0.44%     583.779us       0.320us       0.000us         0.00%       0.000us       0.000us          1824  \n                                         aten::uniform_         0.24%     316.239us         0.44%     588.556us      12.011us      72.320us         0.12%      72.320us       1.476us            49  \n                                     aten::exponential_         0.21%     283.645us         0.36%     486.112us      15.191us     265.285us         0.43%     265.285us       8.290us            32  \n                                     aten::index_select         0.18%     239.031us         0.59%     790.078us      49.380us       0.000us         0.00%      31.041us       1.940us            16  \n                                           aten::gather         0.16%     218.724us         0.27%     364.846us      22.803us      31.041us         0.05%      31.041us       1.940us            16  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \nSelf CPU time total: 133.188ms\nSelf CUDA time total: 62.363ms\n",
+    "engine_meta": {
+      "engine": "sparsespec-5c9616c9af10-patch1-adapter2",
+      "model": "christykl/sparsespec-grpo-baseline",
+      "revision": "step-000",
+      "seed": 0,
+      "kv_cache": "sparse",
+      "draft_length": 8,
+      "kv_capacity": 131072,
+      "budget_ratio": 0.05,
+      "num_min_budget": 128,
+      "max_num_seqs": 128,
+      "chunk_size": 256,
+      "max_model_len": 17408,
+      "kv_gpu_bytes": 15032385536,
+      "kv_host_bytes": 22548578304,
+      "prefix_caching": false,
+      "cuda_graphs": false,
+      "async_cpu": false,
+      "admission_policy": "bounded-lifo-v1",
+      "offload_index_jit_warmed": true,
+      "log_unit": "scheduler iteration; proposals counted on verification",
+      "acceptance_scope": "all verified proposals, including any beyond output EOS/cap"
+    },
+    "warning": "Inclusive host times; GPU work can be charged to a later synchronization. cProfile/torch trace windows perturb execution; not a speed benchmark.",
+    "admission": {
+      "policy": "bounded-lifo-v1",
+      "offload_pages": 57116,
+      "restore_pages": 46816,
+      "parked_requests": 13,
+      "normal_restores": 0,
+      "spec_restores": 9,
+      "spec_offload_pages": 57116,
+      "peak_live_requests": 19,
+      "peak_reserved_pages": 313630
+    },
+    "unfinished": 105,
+    "partial_counts": {
+      "emitted": 243430,
+      "accepted": 207419,
+      "drafted": 287946
+    }
+  },
+  "finished": 1796014241.074074
+}

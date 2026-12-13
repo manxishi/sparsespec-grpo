@@ -1,0 +1,333 @@
+{
+  "run": "rq2-vllm-eagle3-seed0",
+  "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+  "engine": {
+    "name": "vllm",
+    "version": "0.33.0"
+  },
+  "env": {
+    "vllm": "0.33.0",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.20.2",
+    "cuda": "13.0",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "2722a74",
+    "modal_gpu_pin": "H100!",
+    "command": "modal run --detach modal_app/eagle3.py --preset acceptance",
+    "drafter": "AngelSlim/Qwen3-1.7B_eagle3",
+    "drafter_sha": "94441b48acc5804677ae12259617c83323b543a9"
+  },
+  "labels": {
+    "step000": {
+      "status": "done",
+      "spec": {
+        "run": "rq2-vllm-eagle3-seed0",
+        "label": "step000",
+        "ckpt": 0,
+        "prompts": "rq4",
+        "n": 2,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128,
+          "speculative_config": {
+            "method": "eagle3",
+            "model": "AngelSlim/Qwen3-1.7B_eagle3",
+            "revision": "94441b48acc5804677ae12259617c83323b543a9",
+            "num_speculative_tokens": 2
+          }
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0+eagle3",
+        "max_model_len": 17408,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-000",
+        "speculative_config": {
+          "method": "eagle3",
+          "model": "AngelSlim/Qwen3-1.7B_eagle3",
+          "revision": "94441b48acc5804677ae12259617c83323b543a9",
+          "num_speculative_tokens": 2
+        },
+        "disable_log_stats": false,
+        "spec_decode": {
+          "num_drafts": 1144267,
+          "tokens_drafted": 2288534,
+          "tokens_accepted": 1062632,
+          "accepted_per_pos": [
+            682152,
+            380480
+          ]
+        }
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5518.2025,
+        "len/p50": 4258,
+        "len/p90": 11629,
+        "len/max": 16384,
+        "len/truncation_rate": 0.0525,
+        "time/rollout_s": 249.24088096618652,
+        "time/rollout_full_batch_s": 151.1780424118042,
+        "time/rollout_tail_s": 98.06282448768616,
+        "rollout/tokens_per_s": 8856.01507843913,
+        "rollout/full_batch_tokens_per_s": 11739.390004572688,
+        "rollout/tail_tokens_per_s": 4410.876417844917,
+        "rollout/decode_steps": 15140,
+        "rollout/tail_steps": 7861,
+        "rollout/tail_ms_per_step": 12.474599222450854,
+        "n_prompts": 200,
+        "n": 2,
+        "n_samples": 400,
+        "tokens_total": 2207281,
+        "reward/mean": 0.885,
+        "reward/frac_prompts_all_equal": 0.92,
+        "mem/gpu_peak_gb": 72.519287109375,
+        "mem/host_rss_peak_gb": 14.945640563964844,
+        "mem/n_samples": 498,
+        "time/reward_s": 0.9761288166046143,
+        "engine_init_s": 100.17357468605042
+      },
+      "t_done": 1797110797.3767164
+    },
+    "step050": {
+      "status": "done",
+      "spec": {
+        "run": "rq2-vllm-eagle3-seed0",
+        "label": "step050",
+        "ckpt": 50,
+        "prompts": "rq4",
+        "n": 2,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128,
+          "speculative_config": {
+            "method": "eagle3",
+            "model": "AngelSlim/Qwen3-1.7B_eagle3",
+            "revision": "94441b48acc5804677ae12259617c83323b543a9",
+            "num_speculative_tokens": 2
+          }
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-050"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0+eagle3",
+        "max_model_len": 17408,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-050",
+        "speculative_config": {
+          "method": "eagle3",
+          "model": "AngelSlim/Qwen3-1.7B_eagle3",
+          "revision": "94441b48acc5804677ae12259617c83323b543a9",
+          "num_speculative_tokens": 2
+        },
+        "disable_log_stats": false,
+        "spec_decode": {
+          "num_drafts": 1136370,
+          "tokens_drafted": 2272740,
+          "tokens_accepted": 1062592,
+          "accepted_per_pos": [
+            679785,
+            382807
+          ]
+        }
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5498.4075,
+        "len/p50": 4223,
+        "len/p90": 11172,
+        "len/max": 16384,
+        "len/truncation_rate": 0.0325,
+        "time/rollout_s": 241.472393989563,
+        "time/rollout_full_batch_s": 154.0386941432953,
+        "time/rollout_tail_s": 87.43368601799011,
+        "rollout/tokens_per_s": 9108.134324021576,
+        "rollout/full_batch_tokens_per_s": 11680.565133369866,
+        "rollout/tail_tokens_per_s": 4576.085239248357,
+        "rollout/decode_steps": 15317,
+        "rollout/tail_steps": 7946,
+        "rollout/tail_ms_per_step": 11.003484271078545,
+        "n_prompts": 200,
+        "n": 2,
+        "n_samples": 400,
+        "tokens_total": 2199363,
+        "reward/mean": 0.91,
+        "reward/frac_prompts_all_equal": 0.94,
+        "mem/gpu_peak_gb": 72.519287109375,
+        "mem/host_rss_peak_gb": 15.085800170898438,
+        "mem/n_samples": 483,
+        "time/reward_s": 0.9849193096160889,
+        "engine_init_s": 89.9144332408905
+      },
+      "t_done": 1797111137.1160133
+    },
+    "step100": {
+      "status": "done",
+      "spec": {
+        "run": "rq2-vllm-eagle3-seed0",
+        "label": "step100",
+        "ckpt": 100,
+        "prompts": "rq4",
+        "n": 2,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128,
+          "speculative_config": {
+            "method": "eagle3",
+            "model": "AngelSlim/Qwen3-1.7B_eagle3",
+            "revision": "94441b48acc5804677ae12259617c83323b543a9",
+            "num_speculative_tokens": 2
+          }
+        },
+        "save_resp_ids": true,
+        "log_step": null
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-100"
+      },
+      "prompts_sha": "b10e755be8ce6c48",
+      "engine_meta": {
+        "engine": "vllm-0.33.0+eagle3",
+        "max_model_len": 17408,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.9,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "seed": 0,
+        "dtype": "bfloat16",
+        "revision": "step-100",
+        "speculative_config": {
+          "method": "eagle3",
+          "model": "AngelSlim/Qwen3-1.7B_eagle3",
+          "revision": "94441b48acc5804677ae12259617c83323b543a9",
+          "num_speculative_tokens": 2
+        },
+        "disable_log_stats": false,
+        "spec_decode": {
+          "num_drafts": 1085354,
+          "tokens_drafted": 2170708,
+          "tokens_accepted": 1011715,
+          "accepted_per_pos": [
+            649174,
+            362541
+          ]
+        }
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 5243.635,
+        "len/p50": 4120,
+        "len/p90": 10651,
+        "len/max": 16384,
+        "len/truncation_rate": 0.0425,
+        "time/rollout_s": 228.3611421585083,
+        "time/rollout_full_batch_s": 140.86594367027283,
+        "time/rollout_tail_s": 87.49518513679504,
+        "rollout/tokens_per_s": 9184.811304473733,
+        "rollout/full_batch_tokens_per_s": 12253.501130410288,
+        "rollout/tail_tokens_per_s": 4244.267835074641,
+        "rollout/decode_steps": 14915,
+        "rollout/tail_steps": 7826,
+        "rollout/tail_ms_per_step": 11.180064545974322,
+        "n_prompts": 200,
+        "n": 2,
+        "n_samples": 400,
+        "tokens_total": 2097454,
+        "reward/mean": 0.9,
+        "reward/frac_prompts_all_equal": 0.95,
+        "mem/gpu_peak_gb": 72.519287109375,
+        "mem/host_rss_peak_gb": 15.087642669677734,
+        "mem/n_samples": 457,
+        "time/reward_s": 0.9507250785827637,
+        "engine_init_s": 75.39444923400879
+      },
+      "t_done": 1797111448.7488306
+    }
+  },
+  "scores": {
+    "step000.ckpt000": {
+      "status": "done",
+      "label": "step000",
+      "ckpt": 0,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 400,
+      "n_tokens": 2207281,
+      "nll_per_token": 0.25027801841145486,
+      "score_s": 21.00302290916443
+    },
+    "step050.ckpt050": {
+      "status": "done",
+      "label": "step050",
+      "ckpt": 50,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-050"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 400,
+      "n_tokens": 2199363,
+      "nll_per_token": 0.2420625517853159,
+      "score_s": 20.360872268676758
+    },
+    "step100.ckpt100": {
+      "status": "done",
+      "label": "step100",
+      "ckpt": 100,
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-100"
+      },
+      "scorer": {
+        "factory": "ssgrpo.engine.vllm_engine:VLLMEngine",
+        "max_num_seqs": 256,
+        "return_logprobs": false
+      },
+      "n_samples": 400,
+      "n_tokens": 2097454,
+      "nll_per_token": 0.246598266181366,
+      "score_s": 20.21272563934326
+    }
+  }
+}

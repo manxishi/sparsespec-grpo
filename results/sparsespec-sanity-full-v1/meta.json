@@ -1,0 +1,169 @@
+{
+  "status": "completed",
+  "kind": "full-128-response-sanity",
+  "git_sha": "1b4c0b02e47f59734d48a88d93439ec1b5337250",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "started": 1796023539.8101938,
+  "gpu_requested": "H100!",
+  "kv_cache": "full",
+  "command": "modal run --detach modal_app/sparsespec.py::full_sanity --run sparsespec-sanity-full-v1",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_tokens": 16384
+  },
+  "interpretation": "Sanity only; first-use kernels and conservative admission preclude a study speed claim.",
+  "prompts_sha": "28301ff68204e563",
+  "baseline_summary": {
+    "len/mean": 6920.1484375,
+    "len/p50": 5672,
+    "len/p90": 15822,
+    "len/max": 16384,
+    "len/truncation_rate": 0.09375,
+    "time/rollout_s": 210.8386263847351,
+    "time/rollout_full_batch_s": 127.76610493659973,
+    "time/rollout_tail_s": 83.07250881195068,
+    "rollout/tokens_per_s": 4201.2178469785895,
+    "rollout/full_batch_tokens_per_s": 5812.050076727983,
+    "rollout/tail_tokens_per_s": 1723.7471462929989,
+    "rollout/decode_steps": 16386,
+    "rollout/tail_steps": 6858,
+    "rollout/tail_ms_per_step": 12.113226715070091,
+    "n_prompts": 16,
+    "n": 8,
+    "n_samples": 128,
+    "tokens_total": 885779,
+    "reward/mean": 0.7578125,
+    "reward/frac_prompts_all_equal": 0.75,
+    "mem/gpu_peak_gb": 71.915771484375,
+    "mem/host_rss_peak_gb": 14.558609008789062,
+    "mem/n_samples": 420,
+    "time/reward_s": 0.7394325733184814,
+    "engine_init_s": 71.3893551826477
+  },
+  "run": "sparsespec-sanity-full-v1",
+  "factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine": {
+    "name": "sparsespec",
+    "version": "5c9616c9af10-patch1-adapter4"
+  },
+  "env": {
+    "datasets": "5.2.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "1b4c0b02e47f59734d48a88d93439ec1b5337250",
+    "modal_gpu_pin": "H100!"
+  },
+  "labels": {
+    "train-step1": {
+      "status": "done",
+      "spec": {
+        "run": "sparsespec-sanity-full-v1",
+        "label": "train-step1",
+        "ckpt": 0,
+        "prompts": "train_step:1",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128,
+          "kv_cache": "full"
+        },
+        "save_resp_ids": true,
+        "log_step": 1
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "prompts_sha": "28301ff68204e563",
+      "engine_meta": {
+        "engine": "sparsespec-5c9616c9af10-patch1-adapter4",
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000",
+        "seed": 0,
+        "kv_cache": "full",
+        "draft_length": 8,
+        "kv_capacity": 131072,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "max_num_seqs": 128,
+        "chunk_size": 256,
+        "max_model_len": 17408,
+        "kv_gpu_bytes": 15032385536,
+        "kv_host_bytes": 22548578304,
+        "prefix_caching": false,
+        "cuda_graphs": false,
+        "async_cpu": false,
+        "admission_policy": "bounded-lifo-v1",
+        "host_page_freelist": "checked-byteflags-v1",
+        "selected_page_relocation": null,
+        "offload_index_jit_warmed": false,
+        "log_unit": "scheduler iteration; proposals counted on verification",
+        "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+        "admission": {
+          "policy": "bounded-lifo-v1",
+          "offload_pages": 85312,
+          "restore_pages": 85312,
+          "parked_requests": 17,
+          "normal_restores": 17,
+          "spec_restores": 0,
+          "spec_offload_pages": 0,
+          "peak_live_requests": 19,
+          "peak_reserved_pages": 314346
+        }
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 6635.203125,
+        "len/p50": 5191,
+        "len/p90": 15904,
+        "len/max": 16384,
+        "len/truncation_rate": 0.1015625,
+        "time/rollout_s": 678.1523406505585,
+        "time/rollout_full_batch_s": 489.6094241142273,
+        "time/rollout_tail_s": 188.4409534931183,
+        "rollout/tokens_per_s": 1252.3823174970569,
+        "rollout/full_batch_tokens_per_s": 1413.9106926963334,
+        "rollout/tail_tokens_per_s": 833.3751081647708,
+        "rollout/decode_steps": 55192,
+        "rollout/tail_steps": 15590,
+        "rollout/tail_ms_per_step": 12.087296567871602,
+        "n_prompts": 16,
+        "n": 8,
+        "n_samples": 128,
+        "tokens_total": 849306,
+        "reward/mean": 0.7265625,
+        "reward/frac_prompts_all_equal": 0.625,
+        "mem/gpu_peak_gb": 21.54864501953125,
+        "mem/host_rss_peak_gb": 61.349464416503906,
+        "mem/n_samples": 1341,
+        "time/reward_s": 1.1354775428771973,
+        "engine_init_s": 33.15666341781616
+      },
+      "t_done": 1796024268.3165147
+    }
+  },
+  "structural_checks": {
+    "n_samples": 128,
+    "tokens_total": 849306,
+    "stop_count": 115,
+    "length_count": 13
+  },
+  "draft_acceptance": {
+    "drafted": 0,
+    "accepted": 0,
+    "ratio": null
+  },
+  "quality_delta_vs_baseline": {
+    "reward/mean": -0.03125,
+    "len/mean": -284.9453125,
+    "len/truncation_rate": 0.0078125
+  },
+  "quality_review": "Pending human/agent reading; no arbitrary reward threshold or equivalence conclusion.",
+  "finished": 1796024271.81778
+}

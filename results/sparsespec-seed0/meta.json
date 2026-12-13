@@ -1,0 +1,58 @@
+{
+  "run": "sparsespec-seed0",
+  "kind": "RQ3 SparseSpec training arm: 30 GRPO steps",
+  "status": "completed",
+  "git_sha": "48ad660124efb28670769d75649f5899442d6c5c",
+  "command": "SPARSESPEC_DIAGNOSTIC_IMAGE=im-3MJZuCCADcIv4wByOZ6y82 modal run --detach --profile anniewang314 modal_app/sparsespec.py::train --run sparsespec-seed0 --steps 30",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "app": "ap-JyfiH70rlAqTIWOfAnwmoy",
+  "function_call": "fc-01M8Q6X391XD090X7PGEAGZGJV",
+  "gpu": "H100!:2",
+  "cpu": 16,
+  "memory_mib_requested": 229376,
+  "factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine": {
+    "name": "sparsespec",
+    "version": "5c9616c9af10-patch1-adapter5"
+  },
+  "engine_kwargs": {
+    "max_num_seqs": 128,
+    "weight_sync": "inplace"
+  },
+  "env": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB\nNVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "48ad660124efb28670769d75649f5899442d6c5c",
+    "modal_gpu_pin": "H100!:2"
+  },
+  "seed": 0,
+  "steps": 30,
+  "paired_with": "results/baseline-vllm-seed0 steps 1-30 (same prompt batch each step; samples differ at every step, policies from step 2 on)",
+  "attempts": [
+    {
+      "container": "ta-01M8Q71A6THZC8MQ6F2BQXH6JR",
+      "started_utc": "2026-11-30T21:51:08",
+      "ended_utc": "2026-11-30T22:19:34",
+      "outcome": "completed 5 steps; in step 6 the rollout, update, export and engine weight load finished, then the log write / Volume commit never returned; the Modal worker had stopped answering heartbeats and Modal re-scheduled the input ('Worker disappeared'). No resume state yet (saved every 10 steps)",
+      "metrics": "attempt1_metrics.jsonl (5 rows recovered from the app log; not part of the run)"
+    },
+    {
+      "container": "ta-01M8Q8NH7S1FNTAWGGQ70PXBBR",
+      "started_utc": "2026-11-30T22:19:50",
+      "ended_utc": "2026-12-01T00:06",
+      "outcome": "automatic retry restarted from step 1 and completed all 30 steps; metrics.jsonl and engine_logs are entirely from this attempt"
+    }
+  ],
+  "files": {
+    "metrics.jsonl": "one row per step, same keys as the baseline's",
+    "engine_logs/step_XXXX.jsonl.gz": "v1 engine-log schema with tokens_accepted and tokens_drafted (gzipped after download)",
+    "config.json": "written by run_grpo"
+  },
+  "notes": [
+    "train/vllm_logprob_gap is NaN: the engine returns no sampled log-probabilities",
+    "no exports, no W&B; resume state saved at steps 10, 20, 30 (time/other_s on those steps)",
+    "torch 2.8.0+cu128 here vs 2.14.0+cu130 in the baseline"
+  ]
+}

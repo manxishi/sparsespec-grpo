@@ -1,0 +1,5 @@
+# Versions of the numerical stack that ./reproduce.sh was checked with (2026-12-13).
+# Used as: pip install -c constraints.txt -e ".[dev]"
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2

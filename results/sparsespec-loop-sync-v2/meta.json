@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "kind": "GRPO-loop-weight-sync",
+  "git_sha": "ea30c9e3d100c07506e8595ba5c3824c34456433",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "started": 1796027156.9517949,
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "gpu_requested": "H100!:2",
+  "seed": 0,
+  "engine_factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine_kwargs": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000",
+    "max_num_seqs": 4,
+    "kv_capacity": 8192,
+    "draft_length": 8,
+    "weight_sync": "inplace"
+  },
+  "train": {
+    "steps": 0,
+    "seed": 0,
+    "lr": 1e-06,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "kl_beta": 0.0,
+    "loss_agg": "token-mean",
+    "adv_eps": 1e-06,
+    "logprob_chunk": 1024,
+    "resume_every": 0,
+    "export_steps": [],
+    "max_tokens": 16384,
+    "prompts_per_step": 16,
+    "samples_per_prompt": 8,
+    "extra": {}
+  },
+  "sampling": "No rollout samples",
+  "probe": "Unchanged weight_sync_test: one artificial large update; zero GRPO rollout steps",
+  "loop_result": {
+    "run": "sparsespec-loop-sync-v2",
+    "steps": 0
+  },
+  "sync_test": {
+    "n_tokens": 691,
+    "inplace_vs_cold": {
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "change_vllm": {
+      "mean": 0.3381566246909796,
+      "median": 0.010130345821380615,
+      "max": 9.6520357131958
+    },
+    "g0_vllm_vs_trainer_before": {
+      "mean": 0.030161524407217134,
+      "median": 8.84343171492219e-05,
+      "max": 0.6970562934875488
+    },
+    "g1_vllm_vs_trainer_after": {
+      "mean": 0.022048560989522424,
+      "median": 0.0002311980351805687,
+      "max": 0.4285240173339844
+    },
+    "cold_engine_s": 32.17253875732422,
+    "primary_pass": true,
+    "secondary_gap_growth": -0.00811296341769471,
+    "secondary_pass": true
+  },
+  "interpretation": "Shared weight-sync test only; no training-timing or sampling-equivalence claim.",
+  "finished": 1796027264.7318788
+}

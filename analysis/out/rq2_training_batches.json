@@ -1,0 +1,338 @@
+[
+  {
+    "run": "rq1-sparsespec",
+    "label": "train-step1",
+    "checkpoint": 0,
+    "temperature": 1.0,
+    "phases": {
+      "full": {
+        "accepted": 599199,
+        "drafted": 869098,
+        "acceptance": 0.6894492911041102,
+        "seconds": 97.59218573570251
+      },
+      "tail": {
+        "accepted": 113568,
+        "drafted": 149072,
+        "acceptance": 0.7618332081141999,
+        "seconds": 56.25537824630737
+      },
+      "all": {
+        "accepted": 712767,
+        "drafted": 1018170,
+        "acceptance": 0.700047143404343,
+        "seconds": 153.8475639820099
+      }
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8884,
+        "drafted": 9162,
+        "acceptance": 0.9696572800698537
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11283,
+        "drafted": 12392,
+        "acceptance": 0.9105067785668173
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24440,
+        "drafted": 29488,
+        "acceptance": 0.8288117200217038
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 43803,
+        "drafted": 58992,
+        "acceptance": 0.7425244100895037
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 85661,
+        "drafted": 126528,
+        "acceptance": 0.6770122028325746
+      },
+      {
+        "from": 1600,
+        "to": 3200,
+        "accepted": 134299,
+        "drafted": 206040,
+        "acceptance": 0.6518103280916326
+      },
+      {
+        "from": 3200,
+        "to": 6400,
+        "accepted": 177980,
+        "drafted": 267536,
+        "acceptance": 0.6652562645774774
+      },
+      {
+        "from": 6400,
+        "to": 16384,
+        "accepted": 226152,
+        "drafted": 307680,
+        "acceptance": 0.7350234009360375
+      }
+    ]
+  },
+  {
+    "run": "rq1-sparsespec",
+    "label": "train-step26",
+    "checkpoint": 25,
+    "temperature": 1.0,
+    "phases": {
+      "full": {
+        "accepted": 595194,
+        "drafted": 827875,
+        "acceptance": 0.7189418692435452,
+        "seconds": 87.45989179611206
+      },
+      "tail": {
+        "accepted": 81604,
+        "drafted": 109832,
+        "acceptance": 0.7429892927379999,
+        "seconds": 51.07607698440552
+      },
+      "all": {
+        "accepted": 676798,
+        "drafted": 937707,
+        "acceptance": 0.7217585023893391,
+        "seconds": 138.53596878051758
+      }
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8837,
+        "drafted": 9171,
+        "acceptance": 0.9635808526878203
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11274,
+        "drafted": 12392,
+        "acceptance": 0.9097805035506779
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24430,
+        "drafted": 29800,
+        "acceptance": 0.8197986577181208
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 43982,
+        "drafted": 57656,
+        "acceptance": 0.76283474399889
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 87180,
+        "drafted": 120656,
+        "acceptance": 0.7225500596737833
+      },
+      {
+        "from": 1600,
+        "to": 3200,
+        "accepted": 154118,
+        "drafted": 223464,
+        "acceptance": 0.6896770844520818
+      },
+      {
+        "from": 3200,
+        "to": 6400,
+        "accepted": 184036,
+        "drafted": 259320,
+        "acceptance": 0.7096868733610983
+      },
+      {
+        "from": 6400,
+        "to": 16384,
+        "accepted": 162369,
+        "drafted": 224576,
+        "acceptance": 0.7230024579652322
+      }
+    ]
+  },
+  {
+    "run": "rq1-sparsespec",
+    "label": "train-step51",
+    "checkpoint": 50,
+    "temperature": 1.0,
+    "phases": {
+      "full": {
+        "accepted": 454163,
+        "drafted": 624762,
+        "acceptance": 0.7269376178448753,
+        "seconds": 57.85869240760803
+      },
+      "tail": {
+        "accepted": 88068,
+        "drafted": 118280,
+        "acceptance": 0.7445722015556308,
+        "seconds": 55.994123458862305
+      },
+      "all": {
+        "accepted": 542231,
+        "drafted": 743042,
+        "acceptance": 0.7297447519790268,
+        "seconds": 113.85281586647034
+      }
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8846,
+        "drafted": 9058,
+        "acceptance": 0.9765952748951203
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11241,
+        "drafted": 12496,
+        "acceptance": 0.899567861715749
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24446,
+        "drafted": 29696,
+        "acceptance": 0.8232085129310345
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 44115,
+        "drafted": 57448,
+        "acceptance": 0.7679118507171703
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 86964,
+        "drafted": 121360,
+        "acceptance": 0.7165787738958471
+      },
+      {
+        "from": 1600,
+        "to": 3200,
+        "accepted": 139223,
+        "drafted": 200040,
+        "acceptance": 0.6959758048390322
+      },
+      {
+        "from": 3200,
+        "to": 6400,
+        "accepted": 143949,
+        "drafted": 201168,
+        "acceptance": 0.7155660940109759
+      },
+      {
+        "from": 6400,
+        "to": 16384,
+        "accepted": 83447,
+        "drafted": 111776,
+        "acceptance": 0.7465556112224448
+      }
+    ]
+  },
+  {
+    "run": "rq1-sparsespec",
+    "label": "train-step76",
+    "checkpoint": 75,
+    "temperature": 1.0,
+    "phases": {
+      "full": {
+        "accepted": 622931,
+        "drafted": 873886,
+        "acceptance": 0.7128286755938418,
+        "seconds": 95.06822657585144
+      },
+      "tail": {
+        "accepted": 114784,
+        "drafted": 151768,
+        "acceptance": 0.7563122660903484,
+        "seconds": 60.82633137702942
+      },
+      "all": {
+        "accepted": 737715,
+        "drafted": 1025654,
+        "acceptance": 0.719263026322717,
+        "seconds": 155.89455795288086
+      }
+    },
+    "by_position": [
+      {
+        "from": 0,
+        "to": 80,
+        "accepted": 8904,
+        "drafted": 9134,
+        "acceptance": 0.9748193562513685
+      },
+      {
+        "from": 80,
+        "to": 180,
+        "accepted": 11243,
+        "drafted": 12288,
+        "acceptance": 0.9149576822916666
+      },
+      {
+        "from": 180,
+        "to": 400,
+        "accepted": 24419,
+        "drafted": 29904,
+        "acceptance": 0.816579721776351
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "accepted": 43837,
+        "drafted": 59184,
+        "acceptance": 0.7406900513652338
+      },
+      {
+        "from": 800,
+        "to": 1600,
+        "accepted": 86419,
+        "drafted": 124880,
+        "acceptance": 0.692016335682255
+      },
+      {
+        "from": 1600,
+        "to": 3200,
+        "accepted": 147302,
+        "drafted": 216888,
+        "acceptance": 0.6791615949245694
+      },
+      {
+        "from": 3200,
+        "to": 6400,
+        "accepted": 182148,
+        "drafted": 259800,
+        "acceptance": 0.701108545034642
+      },
+      {
+        "from": 6400,
+        "to": 16384,
+        "accepted": 227262,
+        "drafted": 305704,
+        "acceptance": 0.7434053856017586
+      }
+    ]
+  }
+]

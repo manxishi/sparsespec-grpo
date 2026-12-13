@@ -1,0 +1,193 @@
+{
+  "status": "completed",
+  "kind": "full-128-response-sanity",
+  "git_sha": "ea30c9e3d100c07506e8595ba5c3824c34456433",
+  "base_image": "im-3MJZuCCADcIv4wByOZ6y82",
+  "started": 1796026645.2437189,
+  "gpu_requested": "H100!",
+  "kv_cache": "sparse",
+  "command": "modal run --detach modal_app/sparsespec.py::fast_sanity --run sparsespec-sanity-fast-v1",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "max_tokens": 16384
+  },
+  "legacy_adapter4_mode": false,
+  "interpretation": "Sanity check of one batch: quality and structure, plus a single-run speed observation.",
+  "prompts_sha": "28301ff68204e563",
+  "baseline_summary": {
+    "len/mean": 6920.1484375,
+    "len/p50": 5672,
+    "len/p90": 15822,
+    "len/max": 16384,
+    "len/truncation_rate": 0.09375,
+    "time/rollout_s": 210.8386263847351,
+    "time/rollout_full_batch_s": 127.76610493659973,
+    "time/rollout_tail_s": 83.07250881195068,
+    "rollout/tokens_per_s": 4201.2178469785895,
+    "rollout/full_batch_tokens_per_s": 5812.050076727983,
+    "rollout/tail_tokens_per_s": 1723.7471462929989,
+    "rollout/decode_steps": 16386,
+    "rollout/tail_steps": 6858,
+    "rollout/tail_ms_per_step": 12.113226715070091,
+    "n_prompts": 16,
+    "n": 8,
+    "n_samples": 128,
+    "tokens_total": 885779,
+    "reward/mean": 0.7578125,
+    "reward/frac_prompts_all_equal": 0.75,
+    "mem/gpu_peak_gb": 71.915771484375,
+    "mem/host_rss_peak_gb": 14.558609008789062,
+    "mem/n_samples": 420,
+    "time/reward_s": 0.7394325733184814,
+    "engine_init_s": 71.3893551826477
+  },
+  "run": "sparsespec-sanity-fast-v1",
+  "factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine": {
+    "name": "sparsespec",
+    "version": "5c9616c9af10-patch1-adapter5"
+  },
+  "env": {
+    "datasets": "5.2.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "ea30c9e3d100c07506e8595ba5c3824c34456433",
+    "modal_gpu_pin": "H100!"
+  },
+  "labels": {
+    "train-step1": {
+      "status": "done",
+      "spec": {
+        "run": "sparsespec-sanity-fast-v1",
+        "label": "train-step1",
+        "ckpt": 0,
+        "prompts": "train_step:1",
+        "n": 8,
+        "max_tokens": 16384,
+        "temperature": 1.0,
+        "seed": 0,
+        "engine_kwargs": {
+          "max_num_seqs": 128
+        },
+        "save_resp_ids": true,
+        "log_step": 1
+      },
+      "checkpoint": {
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000"
+      },
+      "prompts_sha": "28301ff68204e563",
+      "engine_meta": {
+        "engine": "sparsespec-5c9616c9af10-patch1-adapter5",
+        "model": "christykl/sparsespec-grpo-baseline",
+        "revision": "step-000",
+        "seed": 0,
+        "kv_cache": "sparse",
+        "draft_length": 8,
+        "kv_capacity": 524288,
+        "budget_ratio": 0.05,
+        "num_min_budget": 128,
+        "max_num_seqs": 128,
+        "chunk_size": 256,
+        "max_model_len": 17408,
+        "kv_gpu_bytes": 60129542144,
+        "kv_host_bytes": 90194313216,
+        "prefix_caching": false,
+        "cuda_graphs": true,
+        "async_cpu": true,
+        "graph_sizes": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          384,
+          512,
+          640
+        ],
+        "admission_policy": "bounded-lifo-v2",
+        "reserve": "none",
+        "weight_sync": "reload",
+        "host_page_freelist": "checked-byteflags-v1",
+        "selected_page_relocation": "identity-map-v1",
+        "offload_index_jit_warmed": true,
+        "log_unit": "scheduler iteration; proposals counted on verification",
+        "acceptance_scope": "all verified proposals, including any beyond output EOS/cap",
+        "admission": {
+          "policy": "bounded-lifo-v2",
+          "reserve_full_cap": false,
+          "offload_pages": 0,
+          "restore_pages": 0,
+          "parked_requests": 0,
+          "normal_restores": 0,
+          "spec_restores": 0,
+          "spec_offload_pages": 0,
+          "peak_resident_requests": 128,
+          "peak_live_requests": 128,
+          "peak_reserved_pages": 2111504,
+          "peak_verify_kv": 57197
+        },
+        "graph_tokens": {
+          "total": 2211369,
+          "captured": 2211369,
+          "padded": 825300
+        }
+      },
+      "engine_job_index": 0,
+      "summary": {
+        "len/mean": 6661.9296875,
+        "len/p50": 5331,
+        "len/p90": 14871,
+        "len/max": 16384,
+        "len/truncation_rate": 0.1015625,
+        "time/rollout_s": 151.2553150653839,
+        "time/rollout_full_batch_s": 100.33849287033081,
+        "time/rollout_tail_s": 50.85937571525574,
+        "rollout/tokens_per_s": 5637.666349981733,
+        "rollout/full_batch_tokens_per_s": 7330.446959678108,
+        "rollout/tail_tokens_per_s": 2304.4128708179264,
+        "rollout/decode_steps": 25127,
+        "rollout/tail_steps": 9995,
+        "rollout/tail_ms_per_step": 5.088481812431789,
+        "n_prompts": 16,
+        "n": 8,
+        "n_samples": 128,
+        "tokens_total": 852727,
+        "reward/mean": 0.765625,
+        "reward/frac_prompts_all_equal": 0.75,
+        "mem/gpu_peak_gb": 67.44122314453125,
+        "mem/host_rss_peak_gb": 160.3078384399414,
+        "mem/n_samples": 301,
+        "time/reward_s": 0.8883099555969238,
+        "engine_init_s": 60.41796588897705
+      },
+      "t_done": 1796026881.482605
+    }
+  },
+  "structural_checks": {
+    "n_samples": 128,
+    "tokens_total": 852727,
+    "stop_count": 115,
+    "length_count": 13
+  },
+  "draft_acceptance": {
+    "drafted": 1034418,
+    "accepted": 723613,
+    "ratio": 0.6995363576426551
+  },
+  "quality_delta_vs_baseline": {
+    "reward/mean": 0.0078125,
+    "len/mean": -258.21875,
+    "len/truncation_rate": 0.0078125
+  },
+  "quality_review": "Pending human/agent reading; no arbitrary reward threshold or equivalence conclusion.",
+  "finished": 1796026886.0881767
+}

@@ -1,0 +1,10 @@
+{
+  "run": "baseline-vllm-seed0",
+  "step": 75,
+  "math500/pass@1": 0.88,
+  "math500/mean_len": 5234.932,
+  "math500/truncation_rate": 0.062,
+  "aime24/avg@8": 0.37083333333333335,
+  "aime24/mean_len": 13427.604166666666,
+  "aime24/truncation_rate": 0.5541666666666667
+}

@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "kind": "wrapper-validation",
+  "git_sha": "7b3a776ffb607ebef6364633a1b2fa8431bf4612",
+  "checkpoint": {
+    "model": "christykl/sparsespec-grpo-baseline",
+    "revision": "step-000"
+  },
+  "engine_kwargs": {
+    "max_num_seqs": 4,
+    "kv_capacity": 8192,
+    "draft_length": 8
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "temperature": 1.0,
+  "max_tokens": 256,
+  "seed": 0,
+  "started": 1795995818.8873863,
+  "prompt_ids_sha": "f5f825fb51c43adb",
+  "scoring_tokens": 116,
+  "prompt_ids": [
+    "test/algebra/1018",
+    "test/algebra/1027"
+  ],
+  "hf_bf16_parity": {
+    "mean": 0.04104828088334445,
+    "max": 0.4243059754371643
+  },
+  "error": "Traceback (most recent call last):\n  File \"/root/ssgrpo/engine/sparsespec_validation.py\", line 93, in validate_wrapper\n    raise RuntimeError(f\"Full-model probability parity failed: {report['hf_bf16_parity']}\")\nRuntimeError: Full-model probability parity failed: {'mean': 0.04104828088334445, 'max': 0.4243059754371643}\n",
+  "finished": 1795995856.4796634
+}

@@ -1,0 +1,67 @@
+{
+  "train": {
+    "steps": 30,
+    "seed": 0,
+    "lr": 1e-06,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "kl_beta": 0.0,
+    "loss_agg": "token-mean",
+    "adv_eps": 1e-06,
+    "logprob_chunk": 1024,
+    "resume_every": 10,
+    "export_steps": [],
+    "max_tokens": 16384,
+    "prompts_per_step": 16,
+    "samples_per_prompt": 8,
+    "extra": {}
+  },
+  "fixed": {
+    "MODEL_ID": "Qwen/Qwen3-1.7B",
+    "ENABLE_THINKING": true,
+    "TRAIN_DATASET": "EleutherAI/hendrycks_math",
+    "TRAIN_LEVELS": [
+      "Level 3",
+      "Level 4",
+      "Level 5"
+    ],
+    "MATH500_DATASET": "HuggingFaceH4/MATH-500",
+    "AIME24_DATASET": "HuggingFaceH4/aime_2024",
+    "PROMPT_SUFFIX": "\n\nPlease reason step by step, and put your final answer within \\boxed{}.",
+    "MAX_PROMPT_TOKENS": 1024,
+    "MAX_RESPONSE_TOKENS": 16384,
+    "MAX_MODEL_LEN": 17408,
+    "PROMPTS_PER_STEP": 16,
+    "SAMPLES_PER_PROMPT": 8,
+    "ROLLOUTS_PER_STEP": 128,
+    "ROLLOUT_TEMPERATURE": 1.0,
+    "ROLLOUT_TOP_P": 1.0,
+    "ROLLOUT_TOP_K": -1,
+    "EVAL_TEMPERATURE": 0.6,
+    "EVAL_TOP_P": 0.95,
+    "EVAL_TOP_K": 20,
+    "TAIL_ACTIVE_FRACTION": 0.25
+  },
+  "env": {
+    "torch": "2.8.0+cu128",
+    "transformers": "5.20.2",
+    "cuda": "12.8",
+    "gpus": "NVIDIA H100 80GB HBM3, 81559 MiB\nNVIDIA H100 80GB HBM3, 81559 MiB",
+    "git_sha": "48ad660124efb28670769d75649f5899442d6c5c",
+    "modal_gpu_pin": "H100!:2"
+  },
+  "engine": {
+    "name": "sparsespec",
+    "version": "5c9616c9af10-patch1-adapter5"
+  },
+  "engine_factory": "ssgrpo.engine.sparsespec_engine:SparseSpecEngine",
+  "engine_kwargs": {
+    "max_num_seqs": 128,
+    "weight_sync": "inplace"
+  },
+  "run": "sparsespec-seed0"
+}

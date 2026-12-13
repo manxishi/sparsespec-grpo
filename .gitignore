@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.claude/settings.local.json
+wandb/
+scratch/
+.venv-fw/
+runs_local/
+.agent-role
+.pytest_cache/
+data/rq4_heldout.jsonl
+*.egg-info/
