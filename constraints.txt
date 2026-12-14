@@ -3,3 +3,7 @@
 numpy==2.4.6
 scipy==1.17.1
 matplotlib==3.11.2
+# The Modal client the GPU jobs were launched with. A fresh install otherwise gets 1.7.0, which
+# refuses to build images on a workspace whose image builder is still 2023.12; 1.6.4 works there
+# (checked 2026-12-14 with ./reproduce.sh gpu debug).
+modal==1.6.4
